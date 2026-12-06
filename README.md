@@ -14,7 +14,15 @@ Das LocoPack als [packwiz](https://packwiz.infra.link)-Pack. Freunde installiere
 
 1. In Prism an `LocoPack-E7` arbeiten (Mods, KubeJS, Configs), testen.
 2. `./veroeffentlichen.sh "Kurze Beschreibung"`
-3. Freunde starten neu → Update. Server weiter wie bisher über `~/locopack-server/paket-bauen.sh`.
+3. Freunde starten neu → Update.
+4. Eigener Server (Proxmox CT 100) holt das Pack bei jedem Start/Aufwecken selbst
+   (`/opt/locopack/server-tools/pack-update.sh`, Log `logs/pack-update.log`, nur `side = server/both`).
+   Server-Extras außerhalb des Packs (BlueMap, Baum-Mods) bleiben dabei unangetastet.
+   Der Server des Freundes läuft weiter über `~/locopack-server/paket-bauen.sh`.
+
+Nach dem Veröffentlichen liefert GitHub bis zu ~10 Minuten teils noch alte Dateien aus.
+Startet ein Freund genau dann, kann der Installer mit „index file hash is invalid“ abbrechen –
+einfach ein paar Minuten später nochmal starten.
 
 ## Regeln in `pack-sync.py`
 

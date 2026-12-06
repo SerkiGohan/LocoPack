@@ -120,6 +120,12 @@ disabled_generic_methods = []
 	# - "max_websocket_message" (optional): The maximum size (in bytes) that a computer can send or
 	#   receive in one websocket packet.
 	# - "use_proxy" (optional): Enable use of the HTTP/SOCKS proxy if it is configured.
+	#youcube-local: lokaler YouCube-Server (Docker), siehe server-tools/youcube
+	[[http.rules]]
+		host = "127.0.0.1"
+		port = 5000
+		action = "allow"
+		max_websocket_message = 1048576
 	[[http.rules]]
 		#The magic "$private" host matches all private address ranges, such as localhost and 192.168.0.0/16.
 		#This rule prevents computers accessing internal services, and is strongly recommended.

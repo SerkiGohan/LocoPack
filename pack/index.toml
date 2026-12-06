@@ -173,7 +173,7 @@ preserve = true
 
 [[files]]
 file = "config/computercraft-server.toml"
-hash = "7ba770f3612ebf571a4f18191a3151f16f97102251475f2bbf63c6d0a6d4f12d"
+hash = "a9a58c61c61789c82925c05bd189c687230277b7ca2d562f74a736b9f8dee20e"
 
 [[files]]
 file = "config/connector.json"

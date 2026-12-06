@@ -320,6 +320,15 @@ file = "config/createpropulsion-common.toml"
 hash = "bd7194849785c9704eb361f82d084f3e92e2374f518946e786c5016ce027e9e4"
 
 [[files]]
+file = "config/createthrusters-client.toml"
+hash = "0fac7383297c652c49cc53b7d8480f6a5787622d532b6dd69ca724f3de290a51"
+preserve = true
+
+[[files]]
+file = "config/createthrusters-common.toml"
+hash = "6489e4df971ba974a4883d4e33c6f91e113c2aaf0ad02b55295172bfca017403"
+
+[[files]]
 file = "config/curios-client.toml"
 hash = "f1e31eed2ff11e1c6eda6517dc8b24dabd5b752ba1f8a3503c5ce750af1fc7b4"
 preserve = true
@@ -385,7 +394,7 @@ hash = "87fa025e3fa343b7e2300a9044e39c5f83299f2443071df7cd99f0296a8d5a9e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "0b342ac731eb2736ebf1e8298b9a561fd75e9268782093349e201a8d212d48fb"
+hash = "4b91f5c1cbc80329c1cc656523f10f9499531b91637511a67a4c2721e1e1836d"
 preserve = true
 
 [[files]]
@@ -432,7 +441,7 @@ hash = "60a758a55730a593a2e225989ab1123845bdccea73a7528c2ae3f445a9758e0e"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "02e87e1bf8aa6524646da405fffc3c9dd8acefe0bcf205b39b86e23b7ced4961"
+hash = "a02c26b18be45abfd3d165ee3b20059034cfd7eb815ca937e613552bc25388e0"
 preserve = true
 
 [[files]]
@@ -520,6 +529,20 @@ file = "config/functionalstorage/functionalstorage-common.toml"
 hash = "17d2b12e9fbb5f811850b5a772b6c5e59c352ba8dd87957abdace159656e7771"
 
 [[files]]
+file = "config/gadgetsngizmos-camera-client.toml"
+hash = "23d3a3cf02344039f18f32db8b3f917ac029fe9ea8713b278a2a8d04ba2470e1"
+preserve = true
+
+[[files]]
+file = "config/gadgetsngizmos-lua-common.toml"
+hash = "e5ef22899baebfce1b0780fe54aaf5d45f9984e01626566dc4ce6c6f12e1f67c"
+
+[[files]]
+file = "config/gadgetsngizmos-overlay-client.toml"
+hash = "2b73d3db71bede37296633f23f6ae6cef8b20407a8cb761ec0b507e0bb5bb263"
+preserve = true
+
+[[files]]
 file = "config/guideme.toml"
 hash = "86ad6c16f2290267eb51f3654ebd8410921118450617154f337bdd442af53c28"
 
@@ -557,12 +580,12 @@ preserve = true
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "cce5c075e973e939cb543c2f084999065aad91ef23a32fc7e316d175b54f48d4"
+hash = "385bd7bf853bb7194b03065e95598fac2fbc56e20d765c2aa6b23ed07a1cec55"
 preserve = true
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "d50fee2e4c5df70af5c145357059e6a13df9a9fefdbf72fa75251edaf0596a21"
+hash = "ab044038eb244bd724f20bf257aeaa65883a08f713ac1e87b1feb4c24c69394c"
 preserve = true
 
 [[files]]
@@ -1156,6 +1179,11 @@ hash = "d1086686314eb346b94e1df315ab02319d614853a1489e4f332a4692bf3320aa"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
+hash = "34ea8118c8d9632638913db0b6f8417e45b2698f80e72fd6f6d84d7a548e1c8d"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics-transmission-linkage.pw.toml"
 hash = "ecff1b44da22ec37dab93ac818050a4e74862111d8f18a32d087fbf52fbdee90"
 metafile = true
@@ -1218,6 +1246,11 @@ metafile = true
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
 hash = "7a7743852e044c84e7bfb7c0e1af1ab6160a92b80fa9a5b0bf9ed4151f844051"
+metafile = true
+
+[[files]]
+file = "mods/create-flight-control.pw.toml"
+hash = "6641a89717d42d09a29045cce536632106428f34e045902069091bf0b65eceb7"
 metafile = true
 
 [[files]]
@@ -1363,6 +1396,11 @@ metafile = true
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
 hash = "4bd3b229970b30d15b6233bbfe19af8a6894d6954f6fb0f13c0fbcac16e8d052"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "6f993f3de6cccef9c19903d664a7aa0a67b2c271e9d74be408f302cdec666a76"
 metafile = true
 
 [[files]]

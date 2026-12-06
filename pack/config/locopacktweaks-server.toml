@@ -1,0 +1,27 @@
+[lf_signs]
+	#Wirkung der Lf 7 (Geschwindigkeitstafel):
+	#ENFORCE    = Lok bremst automatisch auf das Limit und kann es nicht überschreiten
+	#LIMIT_ONLY = kein Eingriff, nur Anzeige in der Actionbar und Warnung bei Überschreitung
+	#Lf 6 greift nie ein und zeigt beim Passieren nur 'Lf 6: XX km/h voraus'.
+	#Allowed Values: ENFORCE, LIMIT_ONLY
+	lf7Mode = "ENFORCE"
+	#LIMIT_ONLY: Warnung erst ab so viel km/h über dem Limit.
+	# Default: 2
+	# Range: 0 ~ 50
+	lf7WarnToleranceKmh = 2
+
+[catenary_planner]
+	#Oberleitungs-Planer: so weit (Blöcke) darf der Fahrdraht seitlich neben der Gleismitte liegen.
+	#Kleiner = mehr Halter in Kurven. Der Stromabnehmer verträgt je nach Drahthöhe ca. 0,3-0,75.
+	# Default: 0.3
+	# Range: 0.1 ~ 1.0
+	tolerance = 0.3
+	#Oberleitungs-Planer: größter Abstand zweier Halter (Blöcke, entlang des Gleises).
+	#Wird zusätzlich durch catenaryLength von Electro-Energetics begrenzt.
+	# Default: 24
+	# Range: 4 ~ 64
+	maxSpan = 24
+	#Oberleitungs-Planer: längste Strecke pro Vorgang (Blöcke).
+	# Default: 384
+	# Range: 32 ~ 2048
+	maxPathLength = 384

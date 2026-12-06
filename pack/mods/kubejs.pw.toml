@@ -1,0 +1,20 @@
+filename = 'kubejs-neoforge-2101.7.2-build.381.jar'
+name = 'KubeJS'
+side = "both"
+
+[download]
+hash = 'c795402c73988ed0c03ce61767f9606aa1d606d8'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9396059
+project-id = 238086
+
+[[x-prismlauncher-dependencies]]
+addonId = '1637623'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '416294'
+type = 'REQUIRED'

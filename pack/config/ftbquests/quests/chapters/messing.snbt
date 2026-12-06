@@ -1,0 +1,207 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "messing"
+	group: ""
+	icon: {
+		id: "create:brass_ingot"
+	}
+	id: "0A565464810E81C0"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6CBE76599E4DA7CD"]
+			id: "4230CF9EC86AC4DE"
+			rewards: [{
+				id: "08FB07639463A161"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "22893B0FE07A7743"
+				item: { count: 1, id: "create:raw_zinc" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4230CF9EC86AC4DE"]
+			id: "07EE2373FB936571"
+			rewards: [{
+				id: "6825208432B89D0F"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "589FC8513340D31D"
+				item: { count: 1, id: "create:blaze_burner" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07EE2373FB936571"]
+			id: "3C3B234EC43DA915"
+			rewards: [
+				{
+					id: "615245DBEA80A34D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 8
+					id: "226B7ADE5386E015"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "12A85AF383AA38EB"
+				item: { count: 1, id: "create:brass_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C3B234EC43DA915"]
+			id: "7EAFA306CF7CE230"
+			rewards: [{
+				id: "2BBED0A4A405079B"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "197E889BF579409B"
+				item: { count: 1, id: "create:brass_casing" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7EAFA306CF7CE230"]
+			id: "1B3498C0890DA9AE"
+			rewards: [{
+				id: "34BDACEC6C4BA2B8"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "6EE6BC3E5200D585"
+				item: { count: 1, id: "create:electron_tube" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B3498C0890DA9AE"]
+			id: "2D001659E07CB62D"
+			rewards: [
+				{
+					id: "61DC4165B97C951C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 2
+					id: "58F5E05D77F8EA54"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "72299EFC4B761BCE"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2D001659E07CB62D"]
+			id: "49D66D185C658942"
+			rewards: [{
+				id: "1E361BB862046B84"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "4A38A3CFBA48A1AC"
+				item: { count: 1, id: "create:track" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["49D66D185C658942"]
+			id: "71F562A1EAEA9F58"
+			rewards: [{
+				id: "416419B0B4B1FBA7"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "24CC72ADD7F73DAD"
+				item: { count: 1, id: "create:track_station" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["71F562A1EAEA9F58"]
+			id: "0160884381E357F9"
+			rewards: [{
+				id: "42BEE9B47005DB70"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "25973954400033C4"
+				item: { count: 1, id: "create:controls" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0160884381E357F9"]
+			id: "276D9928CCBAAD69"
+			rewards: [
+				{
+					id: "4E0D170A5075F25D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 64
+					id: "6D6FC7A960AF022F"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "062F27240E7E58A8"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+	]
+}

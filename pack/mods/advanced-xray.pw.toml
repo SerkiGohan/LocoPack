@@ -1,0 +1,12 @@
+filename = 'advanced-xray-neoforge-21.0.0.jar'
+name = 'Advanced XRay (Neoforge Edition)'
+side = "client"
+
+[download]
+hash = '48ef346b13c74634c24300b384b1e6ad63f26caf'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 5432850
+project-id = 256256

@@ -1,0 +1,117 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "regionen"
+	group: ""
+	icon: {
+		id: "naturescompass:naturescompass"
+	}
+	id: "255FCC27F0CE86A5"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["276D9928CCBAAD69"]
+			id: "512436B39C80B909"
+			rewards: [{
+				id: "16EB86F8F91F0D8D"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "46C0AFBD11581D38"
+				item: { count: 1, id: "naturescompass:naturescompass" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["512436B39C80B909"]
+			id: "62EA8537B343C138"
+			rewards: [{
+				id: "55735DE2EADA39CF"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "3A96E3BE78E73599"
+				item: { count: 1, id: "createoreexcavation:vein_finder" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62EA8537B343C138"]
+			id: "7AFAC2F059C7AEA6"
+			rewards: [{
+				id: "015AED233F62E88A"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "439C1B7FFBF3DC8E"
+				item: { count: 1, id: "createoreexcavation:drill" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7AFAC2F059C7AEA6"]
+			id: "4C432CBCC515F6F4"
+			rewards: [
+				{
+					id: "6090300F3D85C7B8"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 2
+					id: "4920E3CD64A9682B"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5299AC1B23EE9B21"
+				item: { count: 1, id: "createoreexcavation:drilling_machine" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C432CBCC515F6F4"]
+			id: "0BC4787A9CECC468"
+			rewards: [
+				{
+					id: "3CB6C4B4B5FEE0C7"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 8
+					id: "479F52DEB8E09E14"
+					item: {
+						count: 1
+						id: "ae2:sky_stone_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "485AD3E739ACFE5D"
+				item: { count: 1, id: "ae2:sky_stone_block" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

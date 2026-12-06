@@ -1,0 +1,183 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "andesit"
+	group: ""
+	icon: {
+		id: "create:andesite_alloy"
+	}
+	id: "421040730887AAB2"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "66ED7AABB1125B02"
+			rewards: [{
+				id: "1ABE3EB98DC39858"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "228D03F12A2EE496"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66ED7AABB1125B02"]
+			id: "1BDA210D6FCF31B3"
+			rewards: [{
+				id: "6132F738A1CD5EBB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "536C7C3CCB542644"
+				item: { components: { "ftbquests:missing_item": "create:shaft" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BDA210D6FCF31B3"]
+			id: "42B37FBD97E54523"
+			rewards: [{
+				id: "7DF157DAD16C1B96"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2DA32E20A0E7CD87"
+				item: { count: 1, id: "create:cogwheel" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42B37FBD97E54523"]
+			id: "451E8758D11E0A0A"
+			rewards: [
+				{
+					id: "109D3104149FED77"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 16
+					id: "1E7288C90728068C"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "59B4EDB20F0652FC"
+				item: { count: 1, id: "create:water_wheel" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["451E8758D11E0A0A"]
+			id: "5C88C6C80EBFDE3E"
+			rewards: [{
+				id: "55B7FE06358A4150"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3D7769AE60C4D1FB"
+				item: { count: 1, id: "create:depot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C88C6C80EBFDE3E"]
+			id: "674E31EBFFC77952"
+			rewards: [{
+				id: "337229F49F31CBD2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "38D6DE2861C00E0B"
+				item: { count: 1, id: "create:mechanical_press" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["674E31EBFFC77952"]
+			id: "3A5BE99C5EE411A0"
+			rewards: [{
+				id: "0B02150DD7B61A61"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5B10CF827466ADB9"
+				item: { count: 1, id: "create:basin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3A5BE99C5EE411A0"]
+			id: "7BD8D86F336F1805"
+			rewards: [{
+				id: "2A1AF2E9FDAAE499"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "56B240A3B40C34AB"
+				item: { count: 1, id: "create:mechanical_mixer" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7BD8D86F336F1805"]
+			id: "6CBE76599E4DA7CD"
+			rewards: [
+				{
+					id: "404A62BEDD863BC7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 32
+					id: "3799447DB938FC52"
+					item: {
+						components: {
+							"ftbquests:missing_item": "create:shaft"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5D735CC8E01135BE"
+				item: { count: 1, id: "create:deployer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+	]
+}

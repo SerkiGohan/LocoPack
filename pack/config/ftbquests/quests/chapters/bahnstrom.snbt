@@ -1,0 +1,115 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bahnstrom"
+	group: ""
+	icon: {
+		id: "electroenergetics:pantograph"
+	}
+	id: "0D2CF69B720EC151"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7A20F34DBC353DC6"]
+			id: "7F4A21EE30294F43"
+			rewards: [{
+				id: "161C12AF510F08A6"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "7D504AE31B133E61"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F4A21EE30294F43"]
+			id: "4FC436C3B0DEA265"
+			rewards: [
+				{
+					id: "12A174583DB4D584"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 16
+					id: "68EC2B8A85A8DE6F"
+					item: {
+						count: 1
+						id: "electroenergetics:catenary_holder"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7457267EB4D47201"
+				item: { count: 1, id: "electroenergetics:catenary_holder" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4FC436C3B0DEA265"]
+			id: "0FCAD5F19B160B74"
+			rewards: [{
+				id: "10889B145F35EFF7"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "5F3C2F3CF44FF39F"
+				item: { count: 1, id: "electroenergetics:pantograph" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0FCAD5F19B160B74"]
+			id: "5B344FCB1BA56E7B"
+			rewards: [
+				{
+					id: "7AC658E991BF307F"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 64
+					id: "1069D3CF2B7BE14F"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "75AE9899DC135603"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B344FCB1BA56E7B"]
+			id: "626284A67772F0D5"
+			rewards: [{
+				id: "476AAF16882CE727"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "3AEBF682DDFFCC36"
+				item: { count: 1, id: "electroenergetics:rail_contact_shoe" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

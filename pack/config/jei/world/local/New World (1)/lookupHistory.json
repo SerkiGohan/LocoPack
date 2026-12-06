@@ -1,0 +1,9 @@
+[
+  {"version":1},
+  {"ingredient":"mekanism:steam","type":"mekanism.api.chemical.ChemicalStack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"railways:paint","components":{"minecraft:custom_data":{"Color":"red"}}},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"railways:red_slashed_locometal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"railways:red_brass_wrapped_locometal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"railways:red_brass_wrapped_locometal_boiler"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createpropulsion:auto_glue"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

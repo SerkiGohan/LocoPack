@@ -1,0 +1,12 @@
+name = "Create Configured"
+filename = "create_configured-1.3.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TFEgPM26/versions/VtFm0eBO/create_configured-1.3.5.jar"
+hash-format = "sha512"
+hash = "9db8c040cf4542716e214a8e3b23cae7eff1c8247b9eb3b7f9c4a525e152d027e10ff8c5b52bd40030c9e26cdd2473bee1968d45432b3618b7b00e9e857400f5"
+
+[update.modrinth]
+mod-id = "TFEgPM26"
+version = "VtFm0eBO"

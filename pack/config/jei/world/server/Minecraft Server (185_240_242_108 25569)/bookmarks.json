@@ -1,0 +1,8 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"ae2:storage_bus"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mekanism:free_runners"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"loconautics:red_ribbed_boiler_body"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mekanism:basic_energy_cube"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"railways:black_locometal_boiler"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

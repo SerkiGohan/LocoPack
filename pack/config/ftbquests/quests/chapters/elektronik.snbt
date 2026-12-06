@@ -1,0 +1,265 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "elektronik"
+	group: ""
+	icon: {
+		id: "ae2:logic_processor"
+	}
+	id: "4851E001AF97B653"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0BC4787A9CECC468"]
+			id: "0A6028D4D9FD0285"
+			rewards: [{
+				id: "47ABC23F213D7223"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "291EED200DB583DC"
+				item: { count: 1, id: "ae2:logic_processor_press" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0A6028D4D9FD0285"]
+			id: "33E648C6CA22549A"
+			rewards: [{
+				id: "6590DD868076E9CA"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "135550819BD1E8B4"
+				item: { count: 1, id: "ae2:printed_logic_processor" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["33E648C6CA22549A"]
+			id: "14C38CA52B3F62A0"
+			rewards: [{
+				id: "59FA09668CAB5168"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "78F415789B342FB8"
+				item: { count: 1, id: "ae2:printed_silicon" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14C38CA52B3F62A0"]
+			id: "77F56E5D2930541E"
+			rewards: [
+				{
+					id: "173EBD12B370E63E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 4
+					id: "72EA136169924B3D"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "43EDA327BEBE3E9F"
+				item: { count: 1, id: "ae2:logic_processor" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77F56E5D2930541E"]
+			id: "529D4AD331D70F8B"
+			rewards: [{
+				id: "2FFFCC41AC42571E"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "363148613CF32A8F"
+				item: { count: 1, id: "ae2:calculation_processor" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["529D4AD331D70F8B"]
+			id: "32DEE6AEA4B8F6F4"
+			rewards: [{
+				id: "51923F89C907621E"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "2431E22A9B0C3674"
+				item: { count: 1, id: "ae2:engineering_processor" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["32DEE6AEA4B8F6F4"]
+			id: "21D26C3DD947DF06"
+			rewards: [
+				{
+					id: "1369B7014CE6B39A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 32
+					id: "3518E20656B8C3AB"
+					item: {
+						count: 1
+						id: "ae2:fluix_glass_cable"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4FA78C8C02E39221"
+				item: { count: 1, id: "ae2:controller" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["21D26C3DD947DF06"]
+			id: "7EC09C8829EC0751"
+			rewards: [{
+				id: "7B036C792164EA76"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "3B8FD9B0515CD673"
+				item: { count: 1, id: "mekanism:metallurgic_infuser" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7EC09C8829EC0751"]
+			id: "758F3603BC1343A6"
+			rewards: [{
+				id: "215A4D231527ABBD"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "797E18285994371C"
+				item: { count: 1, id: "mekanism:basic_control_circuit" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["758F3603BC1343A6"]
+			id: "7CAFCE547BC5CD2E"
+			rewards: [
+				{
+					id: "448F6FD341B82652"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "700A636FA1D57646"
+					item: {
+						count: 1
+						id: "mekanism:steel_casing"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "766DAEA1840202E4"
+				item: { count: 1, id: "mekanism:steel_casing" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7CAFCE547BC5CD2E"]
+			id: "58424D0646FC267B"
+			rewards: [{
+				id: "6C143F1B8DCFBC92"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "712CEF1ED02E243C"
+				item: { count: 1, id: "mekanism:advanced_control_circuit" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["58424D0646FC267B"]
+			id: "00FBD982B00913A3"
+			rewards: [{
+				id: "31BBB8B5CCA42203"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "601B8A5EF2CF7D8B"
+				item: { count: 1, id: "mekanism:elite_control_circuit" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["00FBD982B00913A3"]
+			id: "460B3463FCAAB9E3"
+			rewards: [
+				{
+					id: "47C5FF1FBE89FB7A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "37339ED363D5E40A"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0E0679AFC1AF9026"
+				item: { count: 1, id: "mekanism:ultimate_control_circuit" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+	]
+}

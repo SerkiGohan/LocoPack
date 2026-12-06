@@ -1,0 +1,208 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "powah"
+	group: ""
+	icon: {
+		id: "powah:energizing_orb"
+	}
+	id: "2FDDF01642011804"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6F72AF90580180EF"]
+			id: "407CB36376D7DBCF"
+			rewards: [{
+				id: "664A9EEC285CEA29"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "1F9192AFC78F5512"
+				item: { count: 1, id: "createaddition:capacitor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["407CB36376D7DBCF"]
+			id: "563C8E81A302EB73"
+			rewards: [{
+				id: "3C4559E0DE59A277"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "411D1691086DB5D5"
+				item: { count: 1, id: "powah:dielectric_paste" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["563C8E81A302EB73"]
+			id: "305FC511B8BB4125"
+			rewards: [
+				{
+					id: "4CBA559D8B0F96CA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 32
+					id: "28B4CDD5EB9D090D"
+					item: {
+						count: 1
+						id: "powah:dielectric_paste"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "510BC78A72D6300E"
+				item: { count: 1, id: "powah:energizing_orb" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["305FC511B8BB4125"]
+			id: "6F562873A99F09BD"
+			rewards: [{
+				id: "6CBF91EB7B7D603E"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "53E34F26CBF89816"
+				item: { count: 1, id: "powah:steel_energized" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F562873A99F09BD"]
+			id: "5589F5A3431486CC"
+			rewards: [{
+				id: "6C4A5190625536C9"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "4619A8486683EDE3"
+				item: { count: 1, id: "immersive_aircraft:engine" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5589F5A3431486CC"]
+			id: "0FB8D9D054A828A7"
+			rewards: [
+				{
+					id: "42D1053D298FA38B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 16
+					id: "52DF5D51A6C6E8A6"
+					item: {
+						count: 1
+						id: "minecraft:blaze_powder"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "73FA3D21B5360A9F"
+				item: { count: 1, id: "immersive_aircraft:quadrocopter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0FB8D9D054A828A7"]
+			id: "421594B06A23B25A"
+			rewards: [{
+				id: "5FBF7CCBDF23CBE3"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "5816390F8B27BE43"
+				item: { count: 1, id: "powah:crystal_blazing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["421594B06A23B25A"]
+			id: "48F2168571B07397"
+			rewards: [{
+				id: "3B6A0E1EABD74E4F"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "52444824AC149D8B"
+				item: { count: 1, id: "powah:crystal_niotic" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["48F2168571B07397"]
+			id: "1FDF9A50D322225B"
+			rewards: [{
+				id: "1ABAD3445C7546F5"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "477DE59C49996A37"
+				item: { count: 1, id: "powah:crystal_spirited" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1FDF9A50D322225B"]
+			id: "7A20F34DBC353DC6"
+			rewards: [
+				{
+					id: "0BF9F0D887178CA6"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 4
+					id: "2133B32F8578ADCC"
+					item: {
+						count: 1
+						id: "powah:crystal_nitro"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "389D098051C7EFA5"
+				item: { count: 1, id: "powah:crystal_nitro" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+	]
+}

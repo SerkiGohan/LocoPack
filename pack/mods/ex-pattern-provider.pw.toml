@@ -1,0 +1,28 @@
+filename = 'ExtendedAE-1.21-2.2.43-neoforge.jar'
+name = 'ExtendedAE'
+side = "both"
+
+[download]
+hash = 'fa23f057d44cd66c49271f7f0e503e5c9dd5bf14'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9391213
+project-id = 892005
+
+[[x-prismlauncher-dependencies]]
+addonId = '459929'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '957920'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '223794'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1173950'
+type = 'REQUIRED'

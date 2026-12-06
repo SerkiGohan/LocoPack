@@ -1,0 +1,5 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"minecraft:carrot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:stone_hoe","components":"{\"minecraft:damage\":32}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

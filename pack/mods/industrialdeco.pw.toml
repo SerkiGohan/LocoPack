@@ -1,0 +1,12 @@
+name = "IndustrialDeco (Street Lamps)"
+filename = "industrialdeco-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yP3WOSCW/versions/dQJOyCv0/industrialdeco-1.2.0.jar"
+hash-format = "sha512"
+hash = "7c0f254dec30b2e0cb8f186708ec863123249f51d2fa5997a076f1a3d2a442f755cff925cea1f5df03cecf11186dfa4dc2fcdbc6909b4a3391e955c0a1a82f53"
+
+[update.modrinth]
+mod-id = "yP3WOSCW"
+version = "dQJOyCv0"

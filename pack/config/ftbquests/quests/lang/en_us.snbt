@@ -1,0 +1,196 @@
+{
+	chapter.421040730887AAB2.title: "1. Andesit"
+	quest.66ED7AABB1125B02.title: "Andesitlegierung"
+	quest.66ED7AABB1125B02.quest_subtitle: "Der Grundstoff von Create"
+	quest.66ED7AABB1125B02.quest_desc: ["Andesit + Eisennugget oder Zinknugget ergeben Andesitlegierung.", "Fast alles aus der ersten Create-Stufe braucht sie."]
+	quest.1BDA210D6FCF31B3.title: "Wellen"
+	quest.1BDA210D6FCF31B3.quest_subtitle: "Rotation weiterleiten"
+	quest.1BDA210D6FCF31B3.quest_desc: ["Wellen übertragen Rotationskraft von Block zu Block."]
+	quest.42B37FBD97E54523.title: "Zahnräder"
+	quest.42B37FBD97E54523.quest_subtitle: "Richtung und Tempo"
+	quest.42B37FBD97E54523.quest_desc: ["Zahnräder verbinden Wellen über Ecken und ändern die Drehzahl."]
+	quest.451E8758D11E0A0A.title: "Wasserrad"
+	quest.451E8758D11E0A0A.quest_subtitle: "Deine erste Energiequelle"
+	quest.451E8758D11E0A0A.quest_desc: ["Ein Wasserrad in fließendem Wasser erzeugt Rotation.", "Mehr Räder = mehr Kraft (Stress-Einheiten)."]
+	quest.5C88C6C80EBFDE3E.title: "Depot"
+	quest.5C88C6C80EBFDE3E.quest_subtitle: "Ablagefläche für Maschinen"
+	quest.5C88C6C80EBFDE3E.quest_desc: ["Auf das Depot legst du Items, die Presse oder Deployer bearbeiten sollen."]
+	quest.674E31EBFFC77952.title: "Mechanische Presse"
+	quest.674E31EBFFC77952.quest_subtitle: "Bleche und mehr"
+	quest.674E31EBFFC77952.quest_desc: ["Die Presse macht aus Barren Bleche und drückt in Fließbändern Teile zusammen.", "Im LocoPack ist sie der letzte Schritt fast jeder Elektronik!"]
+	quest.3A5BE99C5EE411A0.title: "Becken"
+	quest.3A5BE99C5EE411A0.quest_subtitle: "Hier wird gemischt"
+	quest.3A5BE99C5EE411A0.quest_desc: ["Ins Becken kommen die Zutaten für Mixer und Presse."]
+	quest.7BD8D86F336F1805.title: "Mechanischer Mixer"
+	quest.7BD8D86F336F1805.quest_subtitle: "Legierungen und Pasten"
+	quest.7BD8D86F336F1805.quest_desc: ["Mixer über einem Becken mischen Zutaten.", "Im LocoPack entsteht hier z. B. Powahs Dielectric Paste – nicht mehr an der Werkbank."]
+	quest.6CBE76599E4DA7CD.title: "Deployer"
+	quest.6CBE76599E4DA7CD.quest_subtitle: "Ein mechanischer Arm"
+	quest.6CBE76599E4DA7CD.quest_desc: ["Der Deployer benutzt das Item in seiner Hand auf dem, was vor ihm liegt.", "Später druckt er mit AE2-Pressen in der Hand die Schaltungen."]
+	chapter.0A565464810E81C0.title: "2. Messing \\& Schiene"
+	quest.4230CF9EC86AC4DE.title: "Zink"
+	quest.4230CF9EC86AC4DE.quest_subtitle: "Für Messing unverzichtbar"
+	quest.4230CF9EC86AC4DE.quest_desc: ["Zink-Erz gibt es überall – die UNENDLICHE Zink-Ader aber nur in Wald und Ebene.", "Tipp: Für Messing brauchst du viel davon."]
+	quest.07EE2373FB936571.title: "Lohenbrenner"
+	quest.07EE2373FB936571.quest_subtitle: "Hitze für den Mixer"
+	quest.07EE2373FB936571.quest_desc: ["Ein Lohenbrenner unter dem Becken erhitzt es – nötig für Messing."]
+	quest.3C3B234EC43DA915.title: "Messing"
+	quest.3C3B234EC43DA915.quest_subtitle: "Kupfer + Zink, beheizt gemischt"
+	quest.3C3B234EC43DA915.quest_desc: ["Kupfer und Zink im beheizten Becken mischen ergibt Messing.", "Ab hier hängen fast alle großen Mods an Create-Messing."]
+	quest.7EAFA306CF7CE230.title: "Messinggehäuse"
+	quest.7EAFA306CF7CE230.quest_subtitle: "Für fortgeschrittene Maschinen"
+	quest.7EAFA306CF7CE230.quest_desc: ["Wird auch für Mekanisms Steel Casing gebraucht."]
+	quest.1B3498C0890DA9AE.title: "Elektronenröhre"
+	quest.1B3498C0890DA9AE.quest_subtitle: "Die erste Elektronik"
+	quest.1B3498C0890DA9AE.quest_desc: ["Wird im Fließband für Mekanisms Steuerschaltkreise gebraucht."]
+	quest.2D001659E07CB62D.title: "Präzisionsmechanismus"
+	quest.2D001659E07CB62D.quest_subtitle: "Dein erstes Fließband"
+	quest.2D001659E07CB62D.quest_desc: ["Entsteht per Sequenced Assembly: mehrere Deployer und eine Säge/Presse hintereinander.", "Im LocoPack eines der wichtigsten Bauteile überhaupt:", "Metallurgic Infuser, Steel Casing, AE2-Pressen und mehr brauchen ihn."]
+	quest.49D66D185C658942.title: "Gleise"
+	quest.49D66D185C658942.quest_subtitle: "Die Lebensadern der Welt"
+	quest.49D66D185C658942.quest_desc: ["Rohstoffe gibt es im LocoPack nur in bestimmten Regionen.", "Züge bringen sie zu deiner Fabrik."]
+	quest.71F562A1EAEA9F58.title: "Bahnhof"
+	quest.71F562A1EAEA9F58.quest_subtitle: "Halt für deine Züge"
+	quest.71F562A1EAEA9F58.quest_desc: ["Am Bahnhof baust du Züge zusammen und legst Fahrpläne fest."]
+	quest.0160884381E357F9.title: "Zugsteuerung"
+	quest.0160884381E357F9.quest_subtitle: "Ohne Führerstand keine Fahrt"
+	quest.0160884381E357F9.quest_desc: ["Jede Lok braucht eine Zugsteuerung."]
+	quest.276D9928CCBAAD69.title: "Die erste Fahrt"
+	quest.276D9928CCBAAD69.quest_subtitle: "Loconautics: Züge mit echter Physik"
+	quest.276D9928CCBAAD69.quest_desc: ["Bau einen Zug zusammen und fahr ihn ein Stück.", "Mit Loconautics ist jeder Wagen ein Physik-Körper: Züge können kollidieren und entgleisen!", "Hake die Quest ab, wenn du gefahren bist."]
+	chapter.255FCC27F0CE86A5.title: "3. Regionen \\& Adern"
+	quest.512436B39C80B909.title: "Nature's Compass"
+	quest.512436B39C80B909.quest_subtitle: "Biome gezielt finden"
+	quest.512436B39C80B909.quest_desc: ["Rechtsklick: Biom auswählen, die Nadel zeigt den Weg.", "Wichtig, weil jede unendliche Ader an eine Region gebunden ist."]
+	quest.62EA8537B343C138.title: "Ore Vein Finder"
+	quest.62EA8537B343C138.quest_subtitle: "Adern aufspüren"
+	quest.62EA8537B343C138.quest_desc: ["Zeigt, welche unendliche Ader im aktuellen Chunk liegt.", "In JEI steht bei jedem Rohstoff unter 'Information', in welcher Region seine Ader liegt."]
+	quest.7AFAC2F059C7AEA6.title: "Bohrkopf"
+	quest.7AFAC2F059C7AEA6.quest_subtitle: "Das Werkzeug der Bohrmaschine"
+	quest.7AFAC2F059C7AEA6.quest_desc: ["Bessere Bohrköpfe halten länger."]
+	quest.4C432CBCC515F6F4.title: "Bohrmaschine"
+	quest.4C432CBCC515F6F4.quest_subtitle: "Unendlicher Abbau"
+	quest.4C432CBCC515F6F4.quest_desc: ["Über einer Ader aufgebaut fördert sie endlos Rohstoffe – angetrieben mit Rotation.", "Wertvolle Adern (Diamant, Uran, Meteoritengestein) brauchen viel mehr Kraft und Zeit."]
+	quest.0BC4787A9CECC468.title: "Meteoritengestein"
+	quest.0BC4787A9CECC468.quest_subtitle: "Vergrabene Meteoriten"
+	quest.0BC4787A9CECC468.quest_desc: ["Im LocoPack gibt es keine Meteoriten an der Oberfläche.", "Sky Stone kommt nur aus der seltenen Meteoritengestein-Ader – überall in der Oberwelt.", "Du brauchst ihn für die AE2-Pressen."]
+	chapter.4851E001AF97B653.title: "4. Elektronik-Fließband"
+	quest.0A6028D4D9FD0285.title: "Logik-Presse"
+	quest.0A6028D4D9FD0285.quest_subtitle: "Aus dem Mechanical Crafter"
+	quest.0A6028D4D9FD0285.quest_desc: ["AE2-Pressen baust du im Create Mechanical Crafter:", "Sky Stone + Material in der Mitte + Präzisionsmechanismus.", "Kopien macht weiterhin der Inscriber (Presse + Eisenblock)."]
+	quest.33E648C6CA22549A.title: "Gedruckte Logikschaltung"
+	quest.33E648C6CA22549A.quest_subtitle: "Deployer mit Presse"
+	quest.33E648C6CA22549A.quest_desc: ["Goldbarren aufs Depot, Deployer hält die Logik-Presse -> gedruckte Schaltung.", "Der Circuit Slicer und die Inscriber-Rezepte dafür sind im LocoPack entfernt."]
+	quest.14C38CA52B3F62A0.title: "Gedrucktes Silizium"
+	quest.14C38CA52B3F62A0.quest_subtitle: "Gleiches Prinzip"
+	quest.14C38CA52B3F62A0.quest_desc: ["Silizium + Deployer mit Silizium-Presse."]
+	quest.77F56E5D2930541E.title: "Logikprozessor"
+	quest.77F56E5D2930541E.quest_subtitle: "Vom Fließband"
+	quest.77F56E5D2930541E.quest_desc: ["Prozessoren gibt es NUR per Sequenced Assembly:", "Schaltung -> Silizium aufsetzen -> Redstone aufsetzen -> pressen.", "Inscriber und Crystal Assembler können keine Prozessoren mehr."]
+	quest.529D4AD331D70F8B.title: "Rechenprozessor"
+	quest.529D4AD331D70F8B.quest_subtitle: "Certus-Presse"
+	quest.529D4AD331D70F8B.quest_desc: ["Gleicher Ablauf mit Certus-Quarz und der Rechen-Presse."]
+	quest.32DEE6AEA4B8F6F4.title: "Konstruktionsprozessor"
+	quest.32DEE6AEA4B8F6F4.quest_subtitle: "Diamant-Presse"
+	quest.32DEE6AEA4B8F6F4.quest_desc: ["Gleicher Ablauf mit Diamant und der Konstruktions-Presse."]
+	quest.21D26C3DD947DF06.title: "ME-Controller"
+	quest.21D26C3DD947DF06.quest_subtitle: "Dein ME-Netzwerk"
+	quest.21D26C3DD947DF06.quest_desc: ["Ab hier hast du ein digitales Lager."]
+	quest.7EC09C8829EC0751.title: "Metallurgic Infuser"
+	quest.7EC09C8829EC0751.quest_subtitle: "Einstieg in Mekanism"
+	quest.7EC09C8829EC0751.quest_desc: ["Braucht im LocoPack zwei Präzisionsmechanismen."]
+	quest.758F3603BC1343A6.title: "Basis-Steuerschaltkreis"
+	quest.758F3603BC1343A6.quest_subtitle: "Wieder vom Fließband"
+	quest.758F3603BC1343A6.quest_desc: ["Osmium -> Redstone aufsetzen -> Elektronenröhre aufsetzen -> pressen."]
+	quest.7CAFCE547BC5CD2E.title: "Stahlgehäuse"
+	quest.7CAFCE547BC5CD2E.quest_subtitle: "Gehäuse fast aller Maschinen"
+	quest.7CAFCE547BC5CD2E.quest_desc: ["Braucht Messinggehäuse und Präzisionsmechanismus.", "Tipp: Im Mechanical Crafter lässt es sich automatisieren."]
+	quest.58424D0646FC267B.title: "Fortgeschrittener Schaltkreis"
+	quest.58424D0646FC267B.quest_subtitle: "Infused Alloy + Rosenquarz"
+	quest.58424D0646FC267B.quest_desc: ["Zwei Durchläufe: Legierung + polierter Rosenquarz aufsetzen, pressen."]
+	quest.00FBD982B00913A3.title: "Elite-Schaltkreis"
+	quest.00FBD982B00913A3.quest_subtitle: "Reinforced Alloy + Elektronenröhre"
+	quest.00FBD982B00913A3.quest_desc: ["Zwei Durchläufe mit Reinforced Alloy und Elektronenröhre."]
+	quest.460B3463FCAAB9E3.title: "Ultimativer Schaltkreis"
+	quest.460B3463FCAAB9E3.quest_subtitle: "Atomic Alloy + Präzision"
+	quest.460B3463FCAAB9E3.quest_desc: ["Zwei Durchläufe mit Atomic Alloy und Präzisionsmechanismus."]
+	chapter.36143158BB5F654A.title: "5. Öl"
+	quest.0780D3C7A029FB79.title: "Rohöl"
+	quest.0780D3C7A029FB79.quest_subtitle: "Nur aus der Wüste"
+	quest.0780D3C7A029FB79.quest_desc: ["Rohöl gibt es nur in Wüste, Badlands und Savanne:", "unendlich per Fluid Extractor oder endlich per Pumpjack.", "Bau einen Tankzug!"]
+	quest.6B4074A1FFEAC8C9.title: "Diesel"
+	quest.6B4074A1FFEAC8C9.quest_subtitle: "Raffiniert im Destillationsturm"
+	quest.6B4074A1FFEAC8C9.quest_desc: ["Der Destillationsturm trennt Rohöl in Diesel, Benzin und mehr."]
+	quest.7FB2CF33C3C713E3.title: "Diesel-Motor"
+	quest.7FB2CF33C3C713E3.quest_subtitle: "Starke Rotation"
+	quest.7FB2CF33C3C713E3.quest_desc: ["Liefert viel Rotation – in der Fabrik, auf Luftschiffen und auf Loks."]
+	quest.72C28050B527D051.title: "Thruster"
+	quest.72C28050B527D051.quest_subtitle: "Schub für Luftschiffe"
+	quest.72C28050B527D051.quest_desc: ["Thruster aus Create Propulsion verbrennen Diesel und Benzin."]
+	chapter.568B858ADA77EEFA.title: "6. Strom"
+	quest.4A1A309E3B227FC2.title: "Läufer"
+	quest.4A1A309E3B227FC2.quest_subtitle: "Das drehende Herz der Lichtmaschine"
+	quest.4A1A309E3B227FC2.quest_desc: ["Electro Energetics simuliert echten Strom: Spannung, Stromfluss, Verluste, Kurzschlüsse.", "Eine Lichtmaschine besteht aus Läufer, Ständer und Bürsten."]
+	quest.110FAB994162E3A4.title: "Ständer"
+	quest.110FAB994162E3A4.quest_subtitle: "Mit Magneten"
+	quest.110FAB994162E3A4.quest_desc: ["Der Ständer umschließt den Läufer."]
+	quest.5F53E52237A04AC4.title: "Bürsten"
+	quest.5F53E52237A04AC4.quest_subtitle: "Strom abgreifen"
+	quest.5F53E52237A04AC4.quest_desc: ["Über die Bürsten verlässt der Strom die Lichtmaschine.", "Treib den Läufer mit Create-Rotation an – fertig ist dein Kraftwerk."]
+	quest.5D7F779543CDB8CA.title: "Kupferdraht-Spule"
+	quest.5D7F779543CDB8CA.quest_subtitle: "Leitungen ziehen"
+	quest.5D7F779543CDB8CA.quest_desc: ["Mit Spulen verbindest du Verbinder zu Leitungen.", "Dicker und besser isoliert = weniger Verlust über lange Strecken."]
+	quest.68E7FE373020497E.title: "Verbinder"
+	quest.68E7FE373020497E.quest_subtitle: "Anschlusspunkte"
+	quest.68E7FE373020497E.quest_desc: ["An Verbindern hängen die Leitungen. Für Fernleitungen: Masten und Isolatoren."]
+	quest.6F72AF90580180EF.title: "FE Converter"
+	quest.6F72AF90580180EF.quest_subtitle: "Brücke zu Mekanism, AE2 und Powah"
+	quest.6F72AF90580180EF.quest_desc: ["Wandelt echten Strom in FE um – und zurück.", "Im LocoPack mit Stahlgehäuse aus Mekanism."]
+	chapter.2FDDF01642011804.title: "7. Powah \\& Fliegen"
+	quest.407CB36376D7DBCF.title: "Kondensator"
+	quest.407CB36376D7DBCF.quest_subtitle: "Für Powah gebraucht"
+	quest.407CB36376D7DBCF.quest_desc: ["Steckt im LocoPack im Energizing Orb."]
+	quest.563C8E81A302EB73.title: "Dielectric Paste"
+	quest.563C8E81A302EB73.quest_subtitle: "Aus dem Mixer"
+	quest.563C8E81A302EB73.quest_desc: ["Kohle + Ton + Lava (als Flüssigkeit) im Mixer, oder beheizt mit Lohenstaub."]
+	quest.305FC511B8BB4125.title: "Energizing Orb"
+	quest.305FC511B8BB4125.quest_subtitle: "Herz von Powah"
+	quest.305FC511B8BB4125.quest_desc: ["Braucht einen Kondensator von Crafts \\& Additions."]
+	quest.6F562873A99F09BD.title: "Energized Steel"
+	quest.6F562873A99F09BD.quest_subtitle: "Eisen + Gold + Messing"
+	quest.6F562873A99F09BD.quest_desc: ["Im Orb mit Strom aufladen. Steckt im Flugmotor des Quadrocopters."]
+	quest.5589F5A3431486CC.title: "Flugmotor"
+	quest.5589F5A3431486CC.quest_subtitle: "Energized Steel + Kondensator"
+	quest.5589F5A3431486CC.quest_desc: ["Herz jedes Fluggeräts. Im LocoPack mit Energized Steel, einem Kondensator von Crafts \\& Additions, Kolben, Hochofen und Kessel."]
+	quest.0FB8D9D054A828A7.title: "Abheben!"
+	quest.0FB8D9D054A828A7.quest_subtitle: "Quadrocopter"
+	quest.0FB8D9D054A828A7.quest_desc: ["Flugmotor + 4 Messing-Propeller + 4 Bambus.", "Der Quadrocopter ist das einzige Fluggerät im LocoPack – für weite Strecken bleiben Bahn und Luftschiff.", "Tanken mit Lohenstaub (am ergiebigsten) oder normalem Brennstoff. Upgrade- und Waffenplatz hat er je einen."]
+	quest.421594B06A23B25A.title: "Blazing-Kristall"
+	quest.421594B06A23B25A.quest_subtitle: "Stufe 2"
+	quest.421594B06A23B25A.quest_desc: ["Nächste Stufe für Powahs Generatoren, Energiezellen und Kabel."]
+	quest.48F2168571B07397.title: "Niotic-Kristall"
+	quest.48F2168571B07397.quest_subtitle: "Stufe 3"
+	quest.48F2168571B07397.quest_desc: ["Nächste Stufe für Powahs Generatoren, Energiezellen und Kabel."]
+	quest.1FDF9A50D322225B.title: "Spirited-Kristall"
+	quest.1FDF9A50D322225B.quest_subtitle: "Stufe 4"
+	quest.1FDF9A50D322225B.quest_desc: ["Nächste Stufe für Powahs Generatoren, Energiezellen und Kabel."]
+	quest.7A20F34DBC353DC6.title: "Nitro-Kristall"
+	quest.7A20F34DBC353DC6.quest_subtitle: "Stufe 5 – das Ende der Leiter"
+	quest.7A20F34DBC353DC6.quest_desc: ["Die höchste Powah-Stufe. Glückwunsch!"]
+	chapter.0D2CF69B720EC151.title: "8. Bahnstrom"
+	quest.7F4A21EE30294F43.title: "Elektromotor"
+	quest.7F4A21EE30294F43.quest_subtitle: "Strom wird Rotation"
+	quest.7F4A21EE30294F43.quest_desc: ["Bau einen Elektromotor – die Farbe ist egal.", "Im LocoPack braucht er ein Messinggehäuse.", "Hake die Quest ab, wenn du einen hast."]
+	quest.4FC436C3B0DEA265.title: "Ausleger"
+	quest.4FC436C3B0DEA265.quest_subtitle: "Die Oberleitung tragen"
+	quest.4FC436C3B0DEA265.quest_desc: ["Ausleger halten den Fahrdraht über dem Gleis.", "Aus Mekanism-Stahl – Elektrifizierung ist eine späte Stufe."]
+	quest.0FCAD5F19B160B74.title: "Stromabnehmer"
+	quest.0FCAD5F19B160B74.quest_subtitle: "Kontakt zum Fahrdraht"
+	quest.0FCAD5F19B160B74.quest_desc: ["Kommt aufs Lokdach. Ohne Kontakt zur Oberleitung bleibt die Lok stehen!"]
+	quest.5B344FCB1BA56E7B.title: "Unter Strom"
+	quest.5B344FCB1BA56E7B.quest_subtitle: "Deine erste E-Lok"
+	quest.5B344FCB1BA56E7B.quest_desc: ["Stromabnehmer, Elektromotor, Transmission und Bearing Axle –", "als Loconautics-Zug aufbauen und unter der Oberleitung fahren.", "Tipp: Im Menü der Bearing Axle stellst du die Höchstgeschwindigkeit der Lok ein.", "Hake die Quest ab, wenn sie fährt."]
+	quest.626284A67772F0D5.title: "Schleifschuh"
+	quest.626284A67772F0D5.quest_subtitle: "Alternative: Stromschiene"
+	quest.626284A67772F0D5.quest_desc: ["Statt Oberleitung geht auch eine Stromschiene neben dem Gleis – wie bei der S-Bahn.", "Der Schleifschuh greift den Strom seitlich ab."]
+}

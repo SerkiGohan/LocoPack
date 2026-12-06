@@ -51,7 +51,7 @@ SYNC_FILES = ["shaderpacks/photon_v1.4_LocoPack.zip"]
 
 # Nie mitliefern (PC-spezifisch, Caches, Backups)
 EXCLUDE = [
-    "*.bak", "*.vorher", "*.old", "*.log", "*.lock",
+    "*/.gitignore", "*.bak", "*.vorher", "*.old", "*.log", "*.lock",
     "kubejs/probe/*", "kubejs/cache/*",
     "config/sodium-options.json", "config/sodium-fingerprint.json",
     "config/iris.properties", "config/voxy-config.json", "config/voxyworldgenv2.json",

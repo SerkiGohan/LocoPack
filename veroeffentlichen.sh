@@ -8,6 +8,10 @@ cd "$(dirname "$0")"
 
 ./pack-sync.py
 
+# Jede Pack-Datei muss ins Repo, sonst bricht der Installer bei den Freunden mit 404 ab
+ign=$(git ls-files --others --ignored --exclude-standard -- pack)
+[ -z "$ign" ] || { echo "ABBRUCH: Diese Dateien würde git ignorieren:"; echo "$ign"; exit 1; }
+
 if git diff --quiet -- pack && [ -z "$(git ls-files --others --exclude-standard -- pack)" ]; then
   echo "Nichts geändert – nichts zu veröffentlichen."
   exit 0

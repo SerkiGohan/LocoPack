@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/CT_tablet_apps.json"
+hash = "2ad4414185df13191b8e9247bacfa39d0a19d7c6b10769b03dc4d7fd8a456685"
+
+[[files]]
 file = "config/Mekanism/client.toml"
 hash = "b62144a39839df3e0246f1dfb8f3e359e9fc76a4862b6b1230e703891588b9b2"
 preserve = true
@@ -248,6 +252,10 @@ file = "config/create_enchantment_industry-server.toml"
 hash = "74d6bf333342576057cb0da6252a0aa836191090ec30d75d5e100de2b1fb6f68"
 
 [[files]]
+file = "config/create_flight_control-server.toml"
+hash = "72c2fdc64644d543385d7285fbc4c0683155e1c478870be095931ad3e541520f"
+
+[[files]]
 file = "config/createaddition-common.toml"
 hash = "feb4b2ce386431be41ace375d57aa9939a5149793e6b3089655c0783e0b592e7"
 
@@ -329,6 +337,18 @@ file = "config/createthrusters-common.toml"
 hash = "6489e4df971ba974a4883d4e33c6f91e113c2aaf0ad02b55295172bfca017403"
 
 [[files]]
+file = "config/createthrusters-fuels.json"
+hash = "b5765ea3ea2836a920e0a0085d0d8765f0a4d20dc3d574829b89f343bfcb5ae8"
+
+[[files]]
+file = "config/createthrusters-server.toml"
+hash = "9e993c706f8baab3e8c7cf8bcf26c3204330031e5674ef827c7ba503a6623bf5"
+
+[[files]]
+file = "config/createthrusters-tablet-apps-server.toml"
+hash = "9682a15bf34e509182bdf2daaf51e0259f03b7518c7b0b79b6d9dbac4a58cc27"
+
+[[files]]
 file = "config/curios-client.toml"
 hash = "f1e31eed2ff11e1c6eda6517dc8b24dabd5b752ba1f8a3503c5ce750af1fc7b4"
 preserve = true
@@ -394,7 +414,7 @@ hash = "87fa025e3fa343b7e2300a9044e39c5f83299f2443071df7cd99f0296a8d5a9e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "4b91f5c1cbc80329c1cc656523f10f9499531b91637511a67a4c2721e1e1836d"
+hash = "28d14b0c4d5523fe343babca023108d0d868e3e61f3071dd191c8d7b770a3b68"
 preserve = true
 
 [[files]]
@@ -441,7 +461,7 @@ hash = "60a758a55730a593a2e225989ab1123845bdccea73a7528c2ae3f445a9758e0e"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "a02c26b18be45abfd3d165ee3b20059034cfd7eb815ca937e613552bc25388e0"
+hash = "fa3223e4228f9200fec84c355fdc23164af210b33ea26baf59a82492b91dff7f"
 preserve = true
 
 [[files]]
@@ -529,6 +549,14 @@ file = "config/functionalstorage/functionalstorage-common.toml"
 hash = "17d2b12e9fbb5f811850b5a772b6c5e59c352ba8dd87957abdace159656e7771"
 
 [[files]]
+file = "config/fzzy_config/keybinds.toml"
+hash = "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f"
+
+[[files]]
+file = "config/gadgetsandgizmos_mob_haunting.json"
+hash = "726985bc36cf7d7b94244fb171d110feb91f0b05187ed881b53ed4bd7be8c349"
+
+[[files]]
 file = "config/gadgetsngizmos-camera-client.toml"
 hash = "23d3a3cf02344039f18f32db8b3f917ac029fe9ea8713b278a2a8d04ba2470e1"
 preserve = true
@@ -543,6 +571,10 @@ hash = "2b73d3db71bede37296633f23f6ae6cef8b20407a8cb761ec0b507e0bb5bb263"
 preserve = true
 
 [[files]]
+file = "config/gadgetsngizmos-server.toml"
+hash = "8e0ab509dbf2c870256ed9de82f9091fed9bf2f764fb0c7d19ba4c2230528151"
+
+[[files]]
 file = "config/guideme.toml"
 hash = "86ad6c16f2290267eb51f3654ebd8410921118450617154f337bdd442af53c28"
 
@@ -553,6 +585,15 @@ hash = "7c81cad8f7fe70cb4538c76023f39bf17b8d3d65226ae71084e61844d7aa34d4"
 [[files]]
 file = "config/immersive_aircraft.json"
 hash = "00a6bf25869bf05c55b4c970ee4481c1ff71f28a66d025ceadfcbf73db594e95"
+
+[[files]]
+file = "config/immersive_paintings/client_config.toml"
+hash = "90b9aa91823cb9baf09ea6b91dffbcc4914a47955cb14310293f601905eb1cc3"
+preserve = true
+
+[[files]]
+file = "config/immersive_paintings/common_config.toml"
+hash = "689c5d3f84a34df62c87c76c9d8fce661a9511d82bbb9835c69871a24fa04ed6"
 
 [[files]]
 file = "config/iris-excluded.json"
@@ -615,7 +656,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "8573ef66f221f45906a0d718f5dfbcb1efcc5d087d64d8e37d784e0d0c950e96"
+hash = "52c67a1206f0d42f6efc9882387fdacb3e268f3fc902ccff12af024d84f96204"
 preserve = true
 
 [[files]]
@@ -630,7 +671,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "7de4b6c9e12b223af7fc4dc96b240f1a10081dceea7ab1d66c92b0201fc4a77f"
+hash = "ba9aecb8f4bc632e9a11dbe67ac5b45cf22d84595e860c3e39ce04fbbdf9174c"
 preserve = true
 
 [[files]]
@@ -685,12 +726,12 @@ preserve = true
 
 [[files]]
 file = "config/jei/world/server/Minecraft Server (192_168_178_31)/bookmarks.json"
-hash = "c769767ea77938f8fbb339649781e8f418f50c6e94fa373ee1acc040e20bd99c"
+hash = "84417c669e06f791737a413c9c6d9084203d9a00f5efa3a0a7e0d789d641c2d6"
 preserve = true
 
 [[files]]
 file = "config/jei/world/server/Minecraft Server (192_168_178_31)/lookupHistory.json"
-hash = "a92f34b2ddf701eb94b31008a6346c27a1ac6e1cb5675da5408429ace859779f"
+hash = "9924050895ff2429dafa46e86caec0d91776c0cb491638df9cf489ec631f4bd0"
 preserve = true
 
 [[files]]
@@ -1399,6 +1440,11 @@ hash = "4bd3b229970b30d15b6233bbfe19af8a6894d6954f6fb0f13c0fbcac16e8d052"
 metafile = true
 
 [[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "bf3c1c9e2145c10c765c99b11e7336d8f0d3cec57f38f6887a7b775c9bc696f1"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "6f993f3de6cccef9c19903d664a7aa0a67b2c271e9d74be408f302cdec666a76"
 metafile = true
@@ -1421,6 +1467,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-aircraft.pw.toml"
 hash = "9e0416ac7a7ed23df10986282b47671cd164a1ceced029bc6e0ea23dacd7e94d"
+metafile = true
+
+[[files]]
+file = "mods/immersive-paintings.pw.toml"
+hash = "6b6775cb8aa905bfd80edc5be9d68a6142afccbaf58d20a41709461a95d4c8b4"
 metafile = true
 
 [[files]]

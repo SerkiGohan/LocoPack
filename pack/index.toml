@@ -1001,6 +1001,22 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/assets/kubejs/lang/de_de.json"
+hash = "560186069e09c4f0ae22a460aab73dd20f02e25e7e21d91dd94866a30a1a124a"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "560186069e09c4f0ae22a460aab73dd20f02e25e7e21d91dd94866a30a1a124a"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/steel_paxel.json"
+hash = "5760611056ba62be51a9e8eec69f7ea62cc9a183c7641a84606e770ee84438e6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/steel_paxel.png"
+hash = "0e9d054f4baf1a2c9c62ef00dfda03f067ec5a68b6e6876bb112e807d6e2ca2a"
+
+[[files]]
 file = "kubejs/client_scripts/jei_adern_info.js"
 hash = "f7902f37b930dc82689446416292367e3d0ebfb929b39b12bcc0a8fdcaabf5ee"
 
@@ -1066,6 +1082,10 @@ file = "kubejs/server_scripts/50_ressourcen/oel.js"
 hash = "7a56163f19daade940740015f6c624e7a8c031c5128d0d485c500da0dc97bbca"
 
 [[files]]
+file = "kubejs/server_scripts/50_ressourcen/paxel.js"
+hash = "500ad0167c5584c97a13e22e1a1658ea7389ae1c2531ef61e02299ce522542ea"
+
+[[files]]
 file = "kubejs/server_scripts/55_strom/bahnstrom.js"
 hash = "747986e6ff2b57148d44dae4d31b9426afb76d36e80702d51748980f15445b84"
 
@@ -1104,6 +1124,10 @@ hash = "48b005bad59081d966f9fe74ae41eea26124da0cea78418889d08320fe7f5728"
 [[files]]
 file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
+
+[[files]]
+file = "kubejs/startup_scripts/paxel.js"
+hash = "2ecbb6447ddbfa7b8915ad25404365307dc8b0a32b47951ed7f76faf124c70f5"
 
 [[files]]
 file = "mods/additional-lanterns.pw.toml"

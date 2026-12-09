@@ -414,7 +414,7 @@ hash = "87fa025e3fa343b7e2300a9044e39c5f83299f2443071df7cd99f0296a8d5a9e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "4af732ddaf461c4901780af42408b81031111b7bec598edbf8c13ab950a4ddef"
+hash = "8fc1712e9be8266d3ec6e949bd625f3d28c4bf3cae9d3e1106dc3e1227dce11f"
 preserve = true
 
 [[files]]
@@ -461,7 +461,7 @@ hash = "60a758a55730a593a2e225989ab1123845bdccea73a7528c2ae3f445a9758e0e"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "2c3efa5ed70c66d38191103903d60192d2e88616043031011a4d35f0c74f6cf8"
+hash = "33b531b1510b0469a4f189eba12fa0f1299504d63fec7c893175b84f53e4550e"
 preserve = true
 
 [[files]]
@@ -736,7 +736,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/world/server/Minecraft Server (192_168_178_31)/lookupHistory.json"
-hash = "12cbf9f509425abd7e84be1c7c3e586dc4b10aef8e17e1b61f7e66df979b8910"
+hash = "cfed49d2251b049dc467193ebe6e714f39d19e32426006f94f1a9ece98bf5853"
 preserve = true
 
 [[files]]
@@ -1687,6 +1687,11 @@ metafile = true
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "cc9eb0a85f4c78a2c3ac73ed156d614926062a6b31c912fb463a57d3f46d2507"
+metafile = true
+
+[[files]]
+file = "mods/simplest-paxels.pw.toml"
+hash = "e80acdc9880f4c94ad35be803449f47db5c61f88ab6a8960636d6c0a36a02fca"
 metafile = true
 
 [[files]]

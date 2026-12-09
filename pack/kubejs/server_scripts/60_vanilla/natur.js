@@ -17,7 +17,7 @@
 // selben Becken, wenn eins eine Teilmenge des anderen ist. Create nimmt
 // dann immer das mit den MEISTEN Zutaten (z. B. Tulpe vor Mohn).
 // Merkregel: In Create-Rezepten keine '#tag'-Texte, sonst hält KubeJS
-// sie für Flüssigkeits-Tags (siehe 40_mekanism/kopplung.js).
+// sie für Flüssigkeits-Tags (Ingredient.of('#tag') geht).
 // ============================================================
 
 ServerEvents.recipes(event => {

@@ -41,18 +41,6 @@ ServerEvents.recipes(event => {
   // --- AE2: Meteoriten-Kompass (nutzlos ohne Oberflächen-Meteoriten)
   event.remove({ output: 'ae2:meteorite_compass' })
 
-  // --- Mekanism: Engstellen (40_mekanism/kopplung.js) -------
-  event.remove({ id: 'mekanism:metallurgic_infuser' })
-  event.remove({ id: 'mekanism:steel_casing' })
-  event.remove({ id: 'mekanism:control_circuit/basic' })
-  // Höhere Schaltkreise: Crafting- und Infuser-Varianten
-  event.remove({ id: 'mekanism:control_circuit/advanced' })
-  event.remove({ id: 'mekanism:control_circuit/elite' })
-  event.remove({ id: 'mekanism:control_circuit/ultimate' })
-  event.remove({ id: 'mekanism:control_circuit/infused_advanced' })
-  event.remove({ id: 'mekanism:control_circuit/infused_elite' })
-  event.remove({ id: 'mekanism:control_circuit/infused_ultimate' })
-
   // --- Powah (45_powah/kopplung.js) --------------------------
   event.remove({ id: 'powah:crafting/dielectric_paste' })
   event.remove({ id: 'powah:crafting/dielectric_paste_2' })

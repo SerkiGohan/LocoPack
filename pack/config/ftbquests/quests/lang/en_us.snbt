@@ -39,10 +39,10 @@
 	quest.3C3B234EC43DA915.quest_desc: ["Kupfer und Zink im beheizten Becken mischen ergibt Messing.", "Ab hier hängen fast alle großen Mods an Create-Messing."]
 	quest.7EAFA306CF7CE230.title: "Messinggehäuse"
 	quest.7EAFA306CF7CE230.quest_subtitle: "Für fortgeschrittene Maschinen"
-	quest.7EAFA306CF7CE230.quest_desc: ["Wird auch für Mekanisms Steel Casing gebraucht."]
+	quest.7EAFA306CF7CE230.quest_desc: ["Gehäuse für die Maschinen der späteren Kapitel."]
 	quest.1B3498C0890DA9AE.title: "Elektronenröhre"
 	quest.1B3498C0890DA9AE.quest_subtitle: "Die erste Elektronik"
-	quest.1B3498C0890DA9AE.quest_desc: ["Wird im Fließband für Mekanisms Steuerschaltkreise gebraucht."]
+	quest.1B3498C0890DA9AE.quest_desc: ["Wird für viele Create-Maschinen und Präzisionsmechanismen gebraucht."]
 	quest.2D001659E07CB62D.title: "Präzisionsmechanismus"
 	quest.2D001659E07CB62D.quest_subtitle: "Dein erstes Fließband"
 	quest.2D001659E07CB62D.quest_desc: ["Entsteht per Sequenced Assembly: mehrere Deployer und eine Säge/Presse hintereinander.", "Im LocoPack eines der wichtigsten Bauteile überhaupt:", "Metallurgic Infuser, Steel Casing, AE2-Pressen und mehr brauchen ihn."]
@@ -74,7 +74,7 @@
 	quest.0BC4787A9CECC468.title: "Meteoritengestein"
 	quest.0BC4787A9CECC468.quest_subtitle: "Vergrabene Meteoriten"
 	quest.0BC4787A9CECC468.quest_desc: ["Im LocoPack gibt es keine Meteoriten an der Oberfläche.", "Sky Stone kommt nur aus der seltenen Meteoritengestein-Ader – überall in der Oberwelt.", "Du brauchst ihn für die AE2-Pressen."]
-	chapter.4851E001AF97B653.title: "4. Elektronik-Fließband"
+	chapter.4851E001AF97B653.title: "4. Elektronik \\& Stahl"
 	quest.0A6028D4D9FD0285.title: "Logik-Presse"
 	quest.0A6028D4D9FD0285.quest_subtitle: "Aus dem Mechanical Crafter"
 	quest.0A6028D4D9FD0285.quest_desc: ["AE2-Pressen baust du im Create Mechanical Crafter:", "Sky Stone + Material in der Mitte + Präzisionsmechanismus.", "Kopien macht weiterhin der Inscriber (Presse + Eisenblock)."]
@@ -96,24 +96,27 @@
 	quest.21D26C3DD947DF06.title: "ME-Controller"
 	quest.21D26C3DD947DF06.quest_subtitle: "Dein ME-Netzwerk"
 	quest.21D26C3DD947DF06.quest_desc: ["Ab hier hast du ein digitales Lager."]
-	quest.7EC09C8829EC0751.title: "Metallurgic Infuser"
-	quest.7EC09C8829EC0751.quest_subtitle: "Einstieg in Mekanism"
-	quest.7EC09C8829EC0751.quest_desc: ["Braucht im LocoPack zwei Präzisionsmechanismen."]
-	quest.758F3603BC1343A6.title: "Basis-Steuerschaltkreis"
-	quest.758F3603BC1343A6.quest_subtitle: "Wieder vom Fließband"
-	quest.758F3603BC1343A6.quest_desc: ["Osmium -> Redstone aufsetzen -> Elektronenröhre aufsetzen -> pressen."]
-	quest.7CAFCE547BC5CD2E.title: "Stahlgehäuse"
-	quest.7CAFCE547BC5CD2E.quest_subtitle: "Gehäuse fast aller Maschinen"
-	quest.7CAFCE547BC5CD2E.quest_desc: ["Braucht Messinggehäuse und Präzisionsmechanismus.", "Tipp: Im Mechanical Crafter lässt es sich automatisieren."]
-	quest.58424D0646FC267B.title: "Fortgeschrittener Schaltkreis"
-	quest.58424D0646FC267B.quest_subtitle: "Infused Alloy + Rosenquarz"
-	quest.58424D0646FC267B.quest_desc: ["Zwei Durchläufe: Legierung + polierter Rosenquarz aufsetzen, pressen."]
-	quest.00FBD982B00913A3.title: "Elite-Schaltkreis"
-	quest.00FBD982B00913A3.quest_subtitle: "Reinforced Alloy + Elektronenröhre"
-	quest.00FBD982B00913A3.quest_desc: ["Zwei Durchläufe mit Reinforced Alloy und Elektronenröhre."]
-	quest.460B3463FCAAB9E3.title: "Ultimativer Schaltkreis"
-	quest.460B3463FCAAB9E3.quest_subtitle: "Atomic Alloy + Präzision"
-	quest.460B3463FCAAB9E3.quest_desc: ["Zwei Durchläufe mit Atomic Alloy und Präzisionsmechanismus."]
+	quest.6C2DE9A54DBB56AD.title: "ME-Laufwerk"
+	quest.6C2DE9A54DBB56AD.quest_subtitle: "Platz für Speicherzellen"
+	quest.6C2DE9A54DBB56AD.quest_desc: ["Hier stecken die Speicherzellen deines Netzwerks."]
+	quest.6D153EEE8EC6527F.title: "1k-Speicherzelle"
+	quest.6D153EEE8EC6527F.quest_subtitle: "Der erste Speicher"
+	quest.6D153EEE8EC6527F.quest_desc: ["Kommt ins ME-Laufwerk. Größere Zellen später für mehr Platz."]
+	quest.483EC1835268ED4B.title: "Crafting-Terminal"
+	quest.483EC1835268ED4B.quest_subtitle: "Alles im Blick"
+	quest.483EC1835268ED4B.quest_desc: ["Zeigt dein ganzes Lager und hat ein Crafting-Feld dabei."]
+	quest.ADA64486043B19A7.title: "Muster-Lieferant"
+	quest.ADA64486043B19A7.quest_subtitle: "Rezepte fürs Netzwerk"
+	quest.ADA64486043B19A7.quest_desc: ["Mit Mustern sagst du dem Netzwerk, wie etwas hergestellt wird.", "Der Lieferant gibt die Zutaten an Maschinen weiter – auch an Create-Maschinen."]
+	quest.CA78052EE7ACDF69.title: "Molecular Assembler"
+	quest.CA78052EE7ACDF69.quest_subtitle: "Automatisches Crafting"
+	quest.CA78052EE7ACDF69.quest_desc: ["Neben einen Muster-Lieferanten stellen: Er baut Crafting-Rezepte automatisch.", "Mit Crafting-CPU kann das Netzwerk dann alles auf Bestellung herstellen."]
+	quest.9BC7CA38A50D8EAD.title: "Kohlestaub"
+	quest.9BC7CA38A50D8EAD.quest_subtitle: "Kohle in die Crushing Wheels"
+	quest.9BC7CA38A50D8EAD.quest_desc: ["Kohle zwischen Crushing Wheels zermahlen ergibt Kohlestaub (Create Nuclear)."]
+	quest.19B36D6751ECDB34.title: "Stahl"
+	quest.19B36D6751ECDB34.quest_subtitle: "Aus dem Mixer"
+	quest.19B36D6751ECDB34.quest_desc: ["Eisenbarren + Kohlestaub im Mechanical Mixer -> Stahlbarren.", "Stahl brauchst du später für die Bahnstrom-Teile."]
 	chapter.36143158BB5F654A.title: "5. Öl"
 	quest.0780D3C7A029FB79.title: "Rohöl"
 	quest.0780D3C7A029FB79.quest_subtitle: "Nur aus der Wüste"
@@ -144,8 +147,8 @@
 	quest.68E7FE373020497E.quest_subtitle: "Anschlusspunkte"
 	quest.68E7FE373020497E.quest_desc: ["An Verbindern hängen die Leitungen. Für Fernleitungen: Masten und Isolatoren."]
 	quest.6F72AF90580180EF.title: "FE Converter"
-	quest.6F72AF90580180EF.quest_subtitle: "Brücke zu Mekanism, AE2 und Powah"
-	quest.6F72AF90580180EF.quest_desc: ["Wandelt echten Strom in FE um – und zurück.", "Im LocoPack mit Stahlgehäuse aus Mekanism."]
+	quest.6F72AF90580180EF.quest_subtitle: "Brücke zu AE2 und Powah"
+	quest.6F72AF90580180EF.quest_desc: ["Wandelt echten Strom in FE um – und zurück."]
 	chapter.2FDDF01642011804.title: "7. Powah \\& Fliegen"
 	quest.407CB36376D7DBCF.title: "Kondensator"
 	quest.407CB36376D7DBCF.quest_subtitle: "Für Powah gebraucht"
@@ -183,7 +186,7 @@
 	quest.7F4A21EE30294F43.quest_desc: ["Bau einen Elektromotor – die Farbe ist egal.", "Im LocoPack braucht er ein Messinggehäuse.", "Hake die Quest ab, wenn du einen hast."]
 	quest.4FC436C3B0DEA265.title: "Ausleger"
 	quest.4FC436C3B0DEA265.quest_subtitle: "Die Oberleitung tragen"
-	quest.4FC436C3B0DEA265.quest_desc: ["Ausleger halten den Fahrdraht über dem Gleis.", "Aus Mekanism-Stahl – Elektrifizierung ist eine späte Stufe."]
+	quest.4FC436C3B0DEA265.quest_desc: ["Ausleger halten den Fahrdraht über dem Gleis.", "Aus Stahl (Create Nuclear) – Elektrifizierung ist eine späte Stufe."]
 	quest.0FCAD5F19B160B74.title: "Stromabnehmer"
 	quest.0FCAD5F19B160B74.quest_subtitle: "Kontakt zum Fahrdraht"
 	quest.0FCAD5F19B160B74.quest_desc: ["Kommt aufs Lokdach. Ohne Kontakt zur Oberleitung bleibt die Lok stehen!"]

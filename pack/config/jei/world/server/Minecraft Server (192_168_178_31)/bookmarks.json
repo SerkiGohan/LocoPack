@@ -3,5 +3,5 @@
   {"ingredient":{"id":"create:schematicannon"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create:goggles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create:factory_gauge"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:cart_assembler"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"mekanismtools:diamond_paxel"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

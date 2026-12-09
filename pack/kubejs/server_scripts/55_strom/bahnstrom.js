@@ -1,9 +1,9 @@
-// Create: Electro Energetics – Kopplung an Create und Mekanism
+// Create: Electro Energetics – Kopplung an Create
 //
 //   früh   : Leitungen, Isolatoren, Lichtmaschine, Transformator  -> Originalrezepte
 //   mittel : Elektromotoren (alle 16 Farben)                       -> Messinggehäuse statt Andesit-Block
-//   spät   : Bahnstrom (Stromabnehmer, Ausleger, Schleifschuh)     -> Mekanism-Stahl + Präzisionsmechanismus
-//   spät   : FE-Converter (Brücke zu Mekanism/AE2/Powah)           -> Stahlgehäuse
+//   spät   : Bahnstrom (Stromabnehmer, Ausleger, Schleifschuh)     -> Stahl (Create Nuclear, Mixer) + Präzisionsmechanismus
+//   FE-Converter (Brücke zu AE2/Powah)                             -> Originalrezept
 //
 // Die Diesel-Lok bleibt damit die frühe Lok, die E-Lok ist das Upgrade.
 
@@ -56,16 +56,4 @@ ServerEvents.recipes(event => {
     I: '#c:ingots/steel',
     N: '#c:nuggets/iron'
   }).id('kubejs:strom/catenary_holder')
-
-  // --- Spät: FE-Converter ------------------------------------------------------
-  event.remove({ id: 'electroenergetics:crafting/converter' })
-  event.shaped('electroenergetics:converter', [
-    'C C',
-    'WAW',
-    ' C '
-  ], {
-    C: 'electroenergetics:connector',
-    W: 'electroenergetics:wire_spool',
-    A: 'mekanism:steel_casing'
-  }).id('kubejs:strom/converter')
 })

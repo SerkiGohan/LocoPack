@@ -36,7 +36,7 @@
 			}]
 			tasks: [{
 				id: "536C7C3CCB542644"
-				item: { components: { "ftbquests:missing_item": "create:shaft" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "create:shaft" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -162,11 +162,8 @@
 					count: 32
 					id: "3799447DB938FC52"
 					item: {
-						components: {
-							"ftbquests:missing_item": "create:shaft"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "create:shaft"
 					}
 					type: "item"
 				}

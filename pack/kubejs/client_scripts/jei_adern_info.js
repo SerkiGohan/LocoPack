@@ -3,7 +3,7 @@
 // Ort:  kubejs/client_scripts/jei_adern_info.js
 // Neu laden: Neustart (oder F3 + T)
 //
-// In JEI ein Item anklicken (z. B. Rohes Osmium) -> Reiter "Information"
+// In JEI ein Item anklicken (z. B. Rohes Uran) -> Reiter "Information"
 //
 // WICHTIG: Diese Tabelle ist eine Kopie der Verteilung aus
 // server_scripts/50_ressourcen/adern.js. Wenn du dort eine Ader
@@ -34,14 +34,12 @@ const HAEUFIG_TEXT = {
 const ADERN = {
   'minecraft:raw_iron':          ['berge',     'haeufig'],
   'minecraft:coal':              ['berge',     'haeufig'],
-  'mekanism:raw_osmium':         ['berge',     'normal'],
 
   'minecraft:raw_gold':          ['wueste',    'normal'],
   'minecraft:raw_copper':        ['wueste',    'haeufig'],
-  'mekanism:raw_uranium':        ['wueste',    'selten'],
+  'createnuclear:raw_uranium':   ['wueste',    'selten'],
 
-  'mekanism:raw_tin':            ['meer',      'normal'],
-  'mekanism:raw_lead':           ['meer',      'normal'],
+  'createnuclear:raw_lead':      ['meer',      'normal'],
   'minecraft:lapis_lazuli':      ['meer',      'normal'],
 
   'create:raw_zinc':             ['wald',      'haeufig'],
@@ -49,7 +47,6 @@ const ADERN = {
   'ae2:certus_quartz_crystal':   ['sakura',    'normal'],
 
   'minecraft:diamond':           ['schnee',    'selten'],
-  'mekanism:fluorite_gem':       ['schnee',    'normal'],
   'minecraft:emerald':           ['schnee',    'selten'],
 
   'minecraft:redstone':          ['dschungel', 'haeufig'],

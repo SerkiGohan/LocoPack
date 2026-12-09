@@ -121,18 +121,16 @@ ServerEvents.recipes(event => {
   // Berge / Taiga
   erz('iron',          'Eisen-Ader',             'berge',     'haeufig', 'minecraft:raw_iron',           600,  256)
   erz('coal',          'Kohle-Ader',             'berge',     'haeufig', 'minecraft:coal',               400,  256)
-  erz('osmium',        'Osmium-Ader',            'berge',     'normal',  'mekanism:raw_osmium',          600,  256)
 
   // Wüste / Badlands / Savanne
   erz('gold',          'Gold-Ader',              'wueste',    'normal',  'minecraft:raw_gold',           800,  256)
   erz('copper',        'Kupfer-Ader',            'wueste',    'haeufig', 'minecraft:raw_copper',         500,  256)
-  erz('uranium',       'Uran-Ader',              'wueste',    'selten',  'mekanism:raw_uranium',        1000,  512)
+  erz('uranium',       'Uran-Ader',              'wueste',    'selten',  'createnuclear:raw_uranium',   1000,  512)
   fluessig('oil',      'Rohöl-Quelle',           'wueste',    'normal',  'createdieselgenerators:crude_oil',
                                                                          'createdieselgenerators:crude_oil_bucket', 500, 40, 512)
 
   // Ozean / Strand / Fluss
-  erz('tin',           'Zinn-Ader',              'meer',      'normal',  'mekanism:raw_tin',             600,  256)
-  erz('lead',          'Blei-Ader',              'meer',      'normal',  'mekanism:raw_lead',            600,  256)
+  erz('lead',          'Blei-Ader',              'meer',      'normal',  'createnuclear:raw_lead',       600,  256)
   erz('lapis',         'Lapis-Ader',             'meer',      'normal',  'minecraft:lapis_lazuli',       600,  256)
 
   // Wald / Ebene  (Zink früh und häufig, weil Messing früh gebraucht wird)
@@ -143,7 +141,6 @@ ServerEvents.recipes(event => {
 
   // Schnee / Eis
   erz('diamond',       'Diamant-Ader',           'schnee',    'selten',  'minecraft:diamond',           1600, 1024)
-  erz('fluorite',      'Fluorit-Ader',           'schnee',    'normal',  'mekanism:fluorite_gem',        800,  512)
   erz('emerald',       'Smaragd-Ader',           'schnee',    'selten',  'minecraft:emerald',           1600, 1024)
 
   // Dschungel / Sumpf

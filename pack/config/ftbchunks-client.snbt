@@ -138,53 +138,54 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:parrot": true
-			"minecraft:creeper": true
-			"minecraft:trader_llama": true
-			"minecraft:zombified_piglin": true
-			"cataclysm:deepling_brute": true
-			"minecraft:pig": true
-			"minecraft:zombie": true
-			"quark:crab": true
-			"cataclysm:lionfish": true
-			"minecraft:wandering_trader": true
-			"minecraft:zombie_villager": true
-			"minecraft:bee": true
-			"minecraft:strider": true
-			"minecraft:piglin": true
-			"minecraft:piglin_brute": true
-			"cataclysm:netherite_ministrosity": true
-			"minecraft:cod": false
-			"minecraft:rabbit": true
-			"minecraft:magma_cube": true
-			"minecraft:enderman": true
 			"minecraft:skeleton": true
-			"cataclysm:deepling": true
-			"minecraft:villager": true
-			"minecraft:iron_golem": true
-			"minecraft:hoglin": true
-			"minecraft:tropical_fish": false
-			"minecraft:chicken": true
-			"quark:toretoise": true
-			"minecraft:pufferfish": false
-			"minecraft:bat": true
-			"minecraft:salmon": false
+			"cataclysm:netherite_ministrosity": true
+			"minecraft:wandering_trader": true
+			"minecraft:witch": true
+			"cataclysm:lionfish": true
 			"minecraft:cow": true
-			"minecraft:drowned": true
+			"minecraft:chicken": true
+			"minecraft:silverfish": true
+			"cataclysm:deepling": true
+			"minecraft:zombie": true
+			"minecraft:cod": false
+			"minecraft:zombie_villager": true
+			"quark:toretoise": true
+			"minecraft:pig": true
+			"cataclysm:deepling_brute": true
+			"minecraft:villager": true
+			"minecraft:donkey": true
+			"minecraft:pufferfish": false
+			"minecraft:hoglin": true
+			"minecraft:cave_spider": true
+			"quark:wraith": true
 			"minecraft:squid": true
-			"minecraft:glow_squid": true
+			"minecraft:trader_llama": true
+			"minecraft:drowned": true
+			"minecraft:iron_golem": true
 			"minecraft:horse": true
 			"quark:shiba": true
+			"minecraft:tropical_fish": false
+			"quark:crab": true
+			"minecraft:piglin": true
+			"minecraft:glow_squid": true
+			"minecraft:parrot": true
+			"minecraft:sheep": true
+			"minecraft:magma_cube": true
+			"quark:foxhound": true
+			"minecraft:salmon": false
+			"minecraft:strider": true
+			"minecraft:enderman": true
+			"minecraft:turtle": true
+			"minecraft:bee": true
+			"minecraft:zombified_piglin": true
 			"quark:stoneling": true
 			"minecraft:spider": true
-			"minecraft:sheep": true
-			"minecraft:cave_spider": true
-			"minecraft:donkey": true
-			"minecraft:turtle": true
-			"quark:wraith": true
-			"quark:foxhound": true
-			"minecraft:witch": true
 			"cataclysm:deepling_angler": true
+			"minecraft:creeper": true
+			"minecraft:bat": true
+			"minecraft:piglin_brute": true
+			"minecraft:rabbit": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)

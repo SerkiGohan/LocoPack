@@ -25,3 +25,21 @@
 	# Default: 384
 	# Range: 32 ~ 2048
 	maxPathLength = 384
+
+[decoupler]
+	#Entkupplungsmagnet: trennt nur, wenn der Zug höchstens so schnell fährt (km/h). 0 = immer.
+	# Default: 15
+	# Range: 0 ~ 300
+	maxSpeedKmh = 15
+
+#Nur aktiv, wenn OpenSignals installiert ist. Wirkung (Halt/Zwangsbremsung, Limits) folgt lf7Mode oben.
+[opensignals]
+	#So weit (Blöcke) quer zum Gleis darf der Zug vom Signalfuß entfernt sein (Zugkante).
+	#Größer = Signale weiter neben dem Gleis werden erkannt, aber evtl. auch vom Nachbargleis.
+	# Default: 3.0
+	# Range: 1.0 ~ 8.0
+	lateralRange = 3.0
+	#Blickrichtung der Signale umdrehen (falls Signale nur von hinten wirken).
+	invertFacing = false
+	#Jede Signal-Vorbeifahrt (auch von hinten) mit Begriff im Chat und im Log melden.
+	debug = false

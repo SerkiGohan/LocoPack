@@ -1,0 +1,25 @@
+["Client Only"]
+	#Change the background color of the signalbox gui. Default: -7631989
+	"Signalbox background color" = -7631989
+	#Change the color of normal path elements. Default: -16777216
+	"Signalbox free color" = -16777216
+	#Change the color of a selected path. Default: -16711936
+	"Signalbox select color" = -16711936
+	#Change the color of a blocked path. Default: -65536
+	"Signalbox used color" = -65536
+	#Change the color of a prepared path. Default: 16776960
+	"Signalbox prepared color" = 16776960
+	#Change the color of a selected shunting path. Default: -16711936
+	"Signalbox shunting color" = -16711936
+	#Change the color of trainnumber in the signalbox. Default: -65536
+	"Signalbox trainnumber text color" = -65536
+	#Change the background color of trainnumber in the signalbox. Default: -11534336
+	"Signalbox trainnumber background color" = -11534336
+	#Change the color of a default text. Default: -16777216
+	"Basic text color" = -16777216
+	#Change the color of an info text. Default: -16777046
+	"info text color" = -16777046
+	#Change the color of an error text. Default: -16776961
+	"Error text color" = -16776961
+	#Change the render distance for animated signals. Default: 128
+	"Render distance" = 128

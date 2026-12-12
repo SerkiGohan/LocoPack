@@ -414,7 +414,7 @@ hash = "87fa025e3fa343b7e2300a9044e39c5f83299f2443071df7cd99f0296a8d5a9e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "8fc1712e9be8266d3ec6e949bd625f3d28c4bf3cae9d3e1106dc3e1227dce11f"
+hash = "b671c434a255202f9521e0d2e9fe08f8b5afb521fe1d6f4a194ce5ab9fa9e6dc"
 preserve = true
 
 [[files]]
@@ -461,7 +461,7 @@ hash = "60a758a55730a593a2e225989ab1123845bdccea73a7528c2ae3f445a9758e0e"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "33b531b1510b0469a4f189eba12fa0f1299504d63fec7c893175b84f53e4550e"
+hash = "7d95ac36b767385d6f3e3d2e240dd3ce1c44be90a4d77f47ff181f504e17ae46"
 preserve = true
 
 [[files]]
@@ -656,7 +656,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "8c1bece17d4bd7689c743135429e6e2c2aeb0f9219b26d8f8938d17a8115719e"
+hash = "a756c07f5718be9d4285c419040247495f178a7436c4427effc8d352b6f7e90f"
 preserve = true
 
 [[files]]
@@ -680,66 +680,6 @@ hash = "729cd9f0817c7870e5c22d77b4db4b5f98d78c86c6f3214dcb777f5e720ee703"
 preserve = true
 
 [[files]]
-file = "config/jei/world/local/Creative/lookupHistory.json"
-hash = "b0d0495a32dc1ad57569ab55ca75d3c5afb1198cbc67a0010dca7ccc36755b72"
-preserve = true
-
-[[files]]
-file = "config/jei/world/local/Design-World/lookupHistory.json"
-hash = "b9bb2f8c7bf67e73e672c840e0fd612ebeb7e6cfd5f0c49bd4f149e8b1f98c66"
-preserve = true
-
-[[files]]
-file = "config/jei/world/local/New World (1)/lookupHistory.json"
-hash = "72edd907a95836dd9c295967c3893c13b1aed6a7c249d5d35144bf7bc2718292"
-preserve = true
-
-[[files]]
-file = "config/jei/world/local/New World/bookmarks.json"
-hash = "f6d5c13017fd3267b6c717c9aa9e67f6893ff8e230d243ff5b41cafbbf328f19"
-preserve = true
-
-[[files]]
-file = "config/jei/world/local/New World/lookupHistory.json"
-hash = "db9b671b82dda217957f2b724e50a8bb2d19787b20c3807142c13dbff3e8fada"
-preserve = true
-
-[[files]]
-file = "config/jei/world/local/Survival/bookmarks.json"
-hash = "9e86d9a92362a82dabc6d58409fe6842fe70f57f4fc71250a52cb0b2ccf83ee5"
-preserve = true
-
-[[files]]
-file = "config/jei/world/local/Survival/lookupHistory.json"
-hash = "5b938f8f31226b2065b183cfe8717ec75961c0a1bd52f2d41b920146c6063132"
-preserve = true
-
-[[files]]
-file = "config/jei/world/local/Testwelt/lookupHistory.json"
-hash = "7e8fb7e7a32f6c2fdc7af64f4a7b2b2e38bd587e42f1cca4e31451a05cbd316b"
-preserve = true
-
-[[files]]
-file = "config/jei/world/server/Minecraft Server (185_240_242_108 25569)/bookmarks.json"
-hash = "9ec1c0a7834a9738546ca130f91cd4b3ac769447c407b0c43dcadbdcbd1ddf08"
-preserve = true
-
-[[files]]
-file = "config/jei/world/server/Minecraft Server (185_240_242_108 25569)/lookupHistory.json"
-hash = "270b05a2c18aa04a657357393262155bd5947f0b694ab06a28cde6b1da89b93d"
-preserve = true
-
-[[files]]
-file = "config/jei/world/server/Minecraft Server (192_168_178_31)/bookmarks.json"
-hash = "489987a14212f49909e1f4930cb58b8506b3f8f97c5608fc4383c586e977819d"
-preserve = true
-
-[[files]]
-file = "config/jei/world/server/Minecraft Server (192_168_178_31)/lookupHistory.json"
-hash = "cfed49d2251b049dc467193ebe6e714f39d19e32426006f94f1a9ece98bf5853"
-preserve = true
-
-[[files]]
 file = "config/lithostitched.json"
 hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
 
@@ -758,7 +698,7 @@ hash = "3bdc0b3893ed909d1e4483c6e2fc2bc85f15923c3cba64fec34f63b399092c92"
 
 [[files]]
 file = "config/locopacktweaks-server.toml"
-hash = "c9b6ee8cf295c3c6f5b1514d05dd3bda0c70cec74bc7aacefa38755822daf3df"
+hash = "688465928b4c66a7f7844eb1897d81daf2e0d29ba9bbc2b81da5eab47023075a"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -811,6 +751,15 @@ hash = "0f1415d7fef6d7f6194275501d500b633dd3310aea40d64128edd1b096372f60"
 [[files]]
 file = "config/offroad-server.toml"
 hash = "7dda83d4436419564b495e65b4123ab8453eb926cdd8dabc526e41d3ace6bf40"
+
+[[files]]
+file = "config/opensignals-client.toml"
+hash = "924fac41344405ffafe597004c2c85f3cdf9cdb55c7aa43e9b385e61e58b5313"
+preserve = true
+
+[[files]]
+file = "config/opensignals-common.toml"
+hash = "fbb50479b8ddfadb8fc03941f2380ac5bf37801dbb63912fbe19ad8d9edcc5ed"
 
 [[files]]
 file = "config/ponder-client.toml"
@@ -981,7 +930,7 @@ hash = "3f662a0f5722c1d4331525591b9b18ef5b61a7c959f9524df991dd828b4d7886"
 
 [[files]]
 file = "config/xray-client.toml"
-hash = "4a014115e7486d46093411ed613ab246a3eee449e16d48907d2d5f3754eb3799"
+hash = "0422eff8bbf5fdb19dbc9178319f4cdc58a60d63ea12946643486d633536c6b6"
 preserve = true
 
 [[files]]
@@ -1064,6 +1013,14 @@ hash = "b160037023ba5d5aef2ef099ab293503673dc0856ab9861b3aed2482e6cbf198"
 [[files]]
 file = "kubejs/server_scripts/35_railways/faerben.js"
 hash = "ff255541acb05b2dcae39ccf994737ec338ba2152a9f71e700ecfa75289fe252"
+
+[[files]]
+file = "kubejs/server_scripts/37_opensignals/rezepte.js"
+hash = "3a94e5fdf1370d10d575b7c2cd033fa13bfee57532e89722c9bf9fbde0e71d47"
+
+[[files]]
+file = "kubejs/server_scripts/37_opensignals/zusatz.js"
+hash = "023d698f04db9883b79cf7f6e0b8d8b8ca5ae3918bb69b0fad6c691a6bdc79ce"
 
 [[files]]
 file = "kubejs/server_scripts/45_powah/kopplung.js"
@@ -1580,8 +1537,8 @@ hash = "2c847868e06c5e346a7c6a66755f877c13e88fdb0697069f252bb299f1e051b7"
 metafile = true
 
 [[files]]
-file = "mods/locopacktweaks-1.12.1.jar"
-hash = "e09e77f8edada1f22985a786f002a2ef565f5de15363a6edc048af9da98c041b"
+file = "mods/locopacktweaks-1.22.0.jar"
+hash = "30cdf450f5ae9e88dfbd6dc06c1c72a2e96fbbb73a526b49ea35c31939b52447"
 
 [[files]]
 file = "mods/macaws-bridges.pw.toml"

@@ -1,9 +1,0 @@
-[
-  {"version":1},
-  {"ingredient":"mekanism:steam","type":"mekanism.api.chemical.ChemicalStack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"ironjetpacks:jetpack","components":"{\"ironjetpacks:jetpack_id\":\"ironjetpacks:energized\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"mekanism:dust_steel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"mekanism:ingot_steel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"naturescompass:naturescompass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:raw_zinc"},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]

@@ -42,8 +42,9 @@ CLIENT_ONLY = [
 ]
 
 # Jars ohne Download-Quelle, die nicht in ein öffentliches Repo dürfen
-# (All Rights Reserved). Fehlen bei den Freunden einfach.
-NO_REDISTRIBUTE = ["voxy-0.*"]
+# (All Rights Reserved bzw. interner Build). Fehlen bei den Freunden einfach.
+#   OpenSignals-*: interner 1.21.1-Build, darf nie weitergegeben werden.
+NO_REDISTRIBUTE = ["voxy-0.*", "OpenSignals-*"]
 
 # Ordner/Dateien, die überhaupt synchronisiert werden (relativ zu minecraft/)
 SYNC_DIRS = ["config", "kubejs", "defaultconfigs"]
@@ -59,6 +60,7 @@ EXCLUDE = [
     "config/xaeropatreon.txt", "config/xray/*", "config/spark/*", "config/chunky/*",
     "config/quark_emotes/*", "config/voicechat/voicechat-client.properties",
     "config/voicechat/username-cache.json", "config/voicechat/player-volumes.properties",
+    "config/jei/world/*",  # JEI-Lesezeichen/Suchverlauf je Welt/Server (enthält Server-Adressen)
 ]
 
 # Nur beim ersten Installieren, danach gehören sie dem Spieler

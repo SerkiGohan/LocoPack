@@ -414,7 +414,7 @@ hash = "87fa025e3fa343b7e2300a9044e39c5f83299f2443071df7cd99f0296a8d5a9e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "b671c434a255202f9521e0d2e9fe08f8b5afb521fe1d6f4a194ce5ab9fa9e6dc"
+hash = "91549f95bb31ea4df9ee6d0505fc0e40c2e1beb972c4e93c687c90afc444e6fc"
 preserve = true
 
 [[files]]
@@ -461,7 +461,7 @@ hash = "60a758a55730a593a2e225989ab1123845bdccea73a7528c2ae3f445a9758e0e"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "7d95ac36b767385d6f3e3d2e240dd3ce1c44be90a4d77f47ff181f504e17ae46"
+hash = "dd563646500a81942e4acf5980be78fd6334c7d50823e540170afb99f61e7031"
 preserve = true
 
 [[files]]
@@ -656,7 +656,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "a756c07f5718be9d4285c419040247495f178a7436c4427effc8d352b6f7e90f"
+hash = "9f4daff3ba582e3a73f5f46d270b9a1e7de2c263ed9bbda9e6d879d87c1cda92"
 preserve = true
 
 [[files]]
@@ -695,6 +695,11 @@ hash = "2bd10b1dceba4770e259662a09c28fd1418eed83a82f4dcf07d9683800006049"
 [[files]]
 file = "config/loconautics-server.toml"
 hash = "3bdc0b3893ed909d1e4483c6e2fc2bc85f15923c3cba64fec34f63b399092c92"
+
+[[files]]
+file = "config/locopacktweaks-client.toml"
+hash = "19b7dc9391e337da9bebc2d340ec4b8bd58334e075fba88d6590b30c989acd24"
+preserve = true
 
 [[files]]
 file = "config/locopacktweaks-server.toml"
@@ -930,7 +935,7 @@ hash = "3f662a0f5722c1d4331525591b9b18ef5b61a7c959f9524df991dd828b4d7886"
 
 [[files]]
 file = "config/xray-client.toml"
-hash = "0422eff8bbf5fdb19dbc9178319f4cdc58a60d63ea12946643486d633536c6b6"
+hash = "ac4678bbcd7270ecf47116eebc324c86733e99963447fd0679c78e2201e7889c"
 preserve = true
 
 [[files]]
@@ -1537,8 +1542,8 @@ hash = "2c847868e06c5e346a7c6a66755f877c13e88fdb0697069f252bb299f1e051b7"
 metafile = true
 
 [[files]]
-file = "mods/locopacktweaks-1.22.0.jar"
-hash = "30cdf450f5ae9e88dfbd6dc06c1c72a2e96fbbb73a526b49ea35c31939b52447"
+file = "mods/locopacktweaks-1.23.2.jar"
+hash = "59228dee00f1bee248ea02863b49cd01b70f6e00288e6914453208cf61f63a5b"
 
 [[files]]
 file = "mods/macaws-bridges.pw.toml"

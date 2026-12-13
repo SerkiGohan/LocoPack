@@ -1,0 +1,9 @@
+[lamps]
+	#Helligkeit des Scheinwerfers (weißes Licht) der DR-Lampen in Prozent. 0 = kein Lichtkegel.
+	# Default: 100
+	# Range: 0 ~ 300
+	headlightPercent = 100
+	#Helligkeit des roten Schlusslichts in Prozent (nur mit dem LocoPack-Photon-Shader). 0 = kein Schein.
+	# Default: 100
+	# Range: 0 ~ 300
+	taillightPercent = 100

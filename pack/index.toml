@@ -414,7 +414,7 @@ hash = "87fa025e3fa343b7e2300a9044e39c5f83299f2443071df7cd99f0296a8d5a9e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "91549f95bb31ea4df9ee6d0505fc0e40c2e1beb972c4e93c687c90afc444e6fc"
+hash = "5180d3307ddaac1568dae7f2d4861eb288cd5cf6c86f5fd2025011674b55db72"
 preserve = true
 
 [[files]]
@@ -461,7 +461,7 @@ hash = "60a758a55730a593a2e225989ab1123845bdccea73a7528c2ae3f445a9758e0e"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "dd563646500a81942e4acf5980be78fd6334c7d50823e540170afb99f61e7031"
+hash = "a24d434c9becd38825e9fd1dbaeb1345cbc59e8ed7f4bf55a0699dd60d1645c3"
 preserve = true
 
 [[files]]
@@ -1542,8 +1542,8 @@ hash = "2c847868e06c5e346a7c6a66755f877c13e88fdb0697069f252bb299f1e051b7"
 metafile = true
 
 [[files]]
-file = "mods/locopacktweaks-1.23.2.jar"
-hash = "59228dee00f1bee248ea02863b49cd01b70f6e00288e6914453208cf61f63a5b"
+file = "mods/locopacktweaks-1.23.3.jar"
+hash = "ad6a9b5f6501b542573d7848769f941c0b3b5806922ec9aae6acd463cefc6d9a"
 
 [[files]]
 file = "mods/macaws-bridges.pw.toml"

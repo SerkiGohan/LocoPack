@@ -1,12 +1,12 @@
 name = "LocoPack"
 author = "Serkan"
-version = "2026.12.15-0002"
+version = "2026.12.15-0117"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "59b932732e941a1a4c41fb470ea440c35a7bfa41e1ceaeee50782df081f856e1"
+hash = "98540cd66643dc804e82f673581212d892cf73c15e4f35d1373dcb5f96aef2ed"
 
 [versions]
 minecraft = "1.21.1"

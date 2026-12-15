@@ -414,7 +414,7 @@ hash = "87fa025e3fa343b7e2300a9044e39c5f83299f2443071df7cd99f0296a8d5a9e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "510e454dcf0e2a7eb330f759a292395fb3be35d4dd823975103e5a5143fddb10"
+hash = "09f548630248059a44749c5118f0c6eab1d25c5c6d6b745f6b6c61975e25b5dc"
 preserve = true
 
 [[files]]
@@ -461,7 +461,7 @@ hash = "60a758a55730a593a2e225989ab1123845bdccea73a7528c2ae3f445a9758e0e"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "4a7a4a73a9417aae58c92309cff3ab3cd295e07af8a75aace411826ab09986f0"
+hash = "af90a11f1b0f817172229feb72792b8a14fe735f8efe941fdb6c0586f8deb5df"
 preserve = true
 
 [[files]]
@@ -935,7 +935,7 @@ hash = "3f662a0f5722c1d4331525591b9b18ef5b61a7c959f9524df991dd828b4d7886"
 
 [[files]]
 file = "config/xray-client.toml"
-hash = "ac4678bbcd7270ecf47116eebc324c86733e99963447fd0679c78e2201e7889c"
+hash = "0422eff8bbf5fdb19dbc9178319f4cdc58a60d63ea12946643486d633536c6b6"
 preserve = true
 
 [[files]]
@@ -1042,6 +1042,10 @@ hash = "fd56441a89721ee92e13cf71f1079c4fb5fc9c03423694fff14b80f6215ec460"
 [[files]]
 file = "kubejs/server_scripts/50_ressourcen/oel.js"
 hash = "7a56163f19daade940740015f6c624e7a8c031c5128d0d485c500da0dc97bbca"
+
+[[files]]
+file = "kubejs/server_scripts/50_ressourcen/papier.js"
+hash = "cd6757385cca373744ea9e4b41b00187785425fd874009bea52d622f9b9a37bd"
 
 [[files]]
 file = "kubejs/server_scripts/50_ressourcen/paxel.js"

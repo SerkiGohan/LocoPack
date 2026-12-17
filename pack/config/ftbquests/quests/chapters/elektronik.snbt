@@ -244,7 +244,7 @@
 			}]
 			tasks: [{
 				id: "7ABD1543F9B9C653"
-				item: { count: 1, id: "createnuclear:coal_dust" }
+				item: { count: 1, id: "create:blaze_cake" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -263,14 +263,14 @@
 					id: "7BC525FDEC5C7747"
 					item: {
 						count: 1
-						id: "createnuclear:steel_ingot"
+						id: "sta:steel_ingot"
 					}
 					type: "item"
 				}
 			]
 			tasks: [{
 				id: "3E0A757A86F41E31"
-				item: { count: 1, id: "createnuclear:steel_ingot" }
+				item: { count: 1, id: "sta:steel_ingot" }
 				type: "item"
 			}]
 			x: 1.5d

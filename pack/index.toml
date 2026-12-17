@@ -119,7 +119,7 @@ hash = "3f0d92c8abaf95a68ff79bb2ef9169fd598500070de7e5a616b755f9c5123e6f"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "c849208ad4b7c06ef0f86093b3d9d97067c4abaa664b01bb3902e7c5c6ff50e7"
+hash = "2ae1519bbfa43d069e01b4239ecd61721b118b52512d793d69425adbda585168"
 
 [[files]]
 file = "config/amendments-client.toml"
@@ -496,7 +496,7 @@ hash = "8c58b20a40ec62d3a53f355f17f57f8335bf35add51328ba40fea84c9227d8c7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/elektronik.snbt"
-hash = "203777a2615e0053ec6ea68d72df3781bebabc15b3815918ab9c93df54d6d7d9"
+hash = "c448024ba7d1c5d9b73fa50c56e49d591c98db1102e7979e79bae6c6cf04cc42"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/messing.snbt"
@@ -524,7 +524,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "73bdb51e8b7e007acf29d4473424d2c03ee1c6ba60b15dab0a749a9e1978bdf8"
+hash = "1eb68775154e7eee241435876bd181111f793865f4cc175944f4e02c0129047e"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -797,6 +797,11 @@ file = "config/repurposed_structures-neoforge/modded_loot.toml"
 hash = "cb379be320181310435dcde6fbe227aeca41d015fba34b18e178f58b6f07caae"
 
 [[files]]
+file = "config/ruminate-client.toml"
+hash = "97d8c1958339677b36106e5c5832c88c09878701dbf03a0528ba01811637d14f"
+preserve = true
+
+[[files]]
 file = "config/sable-client.toml"
 hash = "0dd32460fb2fc6a4e438784924c377f11ba416732be1daff68c951e2e197d42d"
 preserve = true
@@ -877,6 +882,27 @@ hash = "598a20e3ee0ab0a5914e6cfe3f963bf5a58a29218b30ae3af4f91449b8e93181"
 [[files]]
 file = "config/sophisticatedstorage-server.toml"
 hash = "d45f4a05ab97663b1a871258124769a34db516354d08bc31c642b761a2893fcb"
+
+[[files]]
+file = "config/sta-bombs.toml"
+hash = "ce6186c609e48e2dba914cd503289779c7f44bba3d3b71ced1ed5e5b10efeba7"
+
+[[files]]
+file = "config/sta-client.toml"
+hash = "c542342173497e554625acb938a38c3692a46151cf98409d0b15f44edaa9849c"
+preserve = true
+
+[[files]]
+file = "config/sta-radiation.toml"
+hash = "51dc96d32f25dc7f10f7137975ec229051a2be05b618dfe1bd2277cd0c3f4f4b"
+
+[[files]]
+file = "config/sta-visuals-prompt-seen"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/sta-worldgen.toml"
+hash = "c05a17b010ccf0dbdf007b2b3a8870c380e6faa3fb90d9546d26cf9a795dc8d5"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -972,7 +998,7 @@ hash = "0e9d054f4baf1a2c9c62ef00dfda03f067ec5a68b6e6876bb112e807d6e2ca2a"
 
 [[files]]
 file = "kubejs/client_scripts/jei_adern_info.js"
-hash = "f7902f37b930dc82689446416292367e3d0ebfb929b39b12bcc0a8fdcaabf5ee"
+hash = "380fe53fee10b39918b4952dd4297dc4b93a659dcd860c74d61bb7dd45aef7c7"
 
 [[files]]
 file = "kubejs/client_scripts/jei_ausblenden.js"
@@ -1037,7 +1063,7 @@ hash = "a96a28b3fd65143586ec3dc939f42bc124fc4ebf3911c31f952da9af96b59c66"
 
 [[files]]
 file = "kubejs/server_scripts/50_ressourcen/adern.js"
-hash = "fd56441a89721ee92e13cf71f1079c4fb5fc9c03423694fff14b80f6215ec460"
+hash = "d58d7ebf34fa2b4938f6dfd6c5b302f06b027008b5ba68d0ecff71f09f636692"
 
 [[files]]
 file = "kubejs/server_scripts/50_ressourcen/oel.js"
@@ -1301,6 +1327,11 @@ hash = "086e489a45729ddad4a91d7ca14982590cbd1eb795642dfb9dbbead5f4677347"
 metafile = true
 
 [[files]]
+file = "mods/create-split-the-atom.pw.toml"
+hash = "d0948a734be81a06172dba28e1be9903c3b7ea1c73a59455487da31c584e249b"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "e84fd5c83bf659951c33781830c54c39483682a5a4b7e6490cb9846787ee4c0c"
 metafile = true
@@ -1317,7 +1348,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-trainutilities.pw.toml"
-hash = "47c1c73a499b82d2b7621570b35ab691ae5a51fc9f06a4176b8fa28cb913f72a"
+hash = "0d933b5a4ef1e1d4926bb8a194ee80e1395714206bb76e5361802ea575ab6768"
 metafile = true
 
 [[files]]
@@ -1328,11 +1359,6 @@ metafile = true
 [[files]]
 file = "mods/createaddition.pw.toml"
 hash = "01743a8ffce604348433702b80d2f6ce9f9967fbc5e275fa64f980e1d6c59f5f"
-metafile = true
-
-[[files]]
-file = "mods/createnuclear.pw.toml"
-hash = "9d63fa601ca951d94a232a1a4c40fa115ba15b3bf0d6941d7ccb1eb7a3372f81"
 metafile = true
 
 [[files]]
@@ -1546,8 +1572,8 @@ hash = "2c847868e06c5e346a7c6a66755f877c13e88fdb0697069f252bb299f1e051b7"
 metafile = true
 
 [[files]]
-file = "mods/locopacktweaks-1.23.4.jar"
-hash = "0e3d097c193509dd1c6afb7d11116c02645664699f3f3dbe4895104e6cc83d8a"
+file = "mods/locopacktweaks-1.23.5.jar"
+hash = "aacc18fbfef535944e2a2a50f68ed0452eac474616be281b9a3e3a35daafd7f1"
 
 [[files]]
 file = "mods/macaws-bridges.pw.toml"
@@ -1662,6 +1688,11 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "dae00104cf94f4b48058900ecb8bdc2d8e348c31783190ab3583ba0f65f22816"
+metafile = true
+
+[[files]]
+file = "mods/ruminate.pw.toml"
+hash = "3fd7f15935fca7757a1e3e9a54eb3a199800e9868b20fbb2918e1a454c05bf8c"
 metafile = true
 
 [[files]]

@@ -37,9 +37,9 @@ const ADERN = {
 
   'minecraft:raw_gold':          ['wueste',    'normal'],
   'minecraft:raw_copper':        ['wueste',    'haeufig'],
-  'createnuclear:raw_uranium':   ['wueste',    'selten'],
+  'sta:raw_uranium':             ['wueste',    'selten'],
 
-  'createnuclear:raw_lead':      ['meer',      'normal'],
+  'sta:raw_fluorite':            ['meer',      'normal'],
   'minecraft:lapis_lazuli':      ['meer',      'normal'],
 
   'create:raw_zinc':             ['wald',      'haeufig'],

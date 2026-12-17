@@ -116,7 +116,7 @@
 	quest.9BC7CA38A50D8EAD.quest_desc: ["Kohle zwischen Crushing Wheels zermahlen ergibt Kohlestaub (Create Nuclear)."]
 	quest.19B36D6751ECDB34.title: "Stahl"
 	quest.19B36D6751ECDB34.quest_subtitle: "Aus dem Mixer"
-	quest.19B36D6751ECDB34.quest_desc: ["Eisenbarren + Kohlestaub im Mechanical Mixer -> Stahlbarren.", "Stahl brauchst du später für die Bahnstrom-Teile."]
+	quest.19B36D6751ECDB34.quest_desc: ["Eisenbarren + Kohle im Mechanical Mixer, superheated (Blaze Burner mit Blaze Cake) -> Stahlbarren.", "Stahl brauchst du später für die Bahnstrom-Teile."]
 	chapter.36143158BB5F654A.title: "5. Öl"
 	quest.0780D3C7A029FB79.title: "Rohöl"
 	quest.0780D3C7A029FB79.quest_subtitle: "Nur aus der Wüste"

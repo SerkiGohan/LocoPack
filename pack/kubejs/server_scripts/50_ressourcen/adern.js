@@ -125,12 +125,13 @@ ServerEvents.recipes(event => {
   // Wüste / Badlands / Savanne
   erz('gold',          'Gold-Ader',              'wueste',    'normal',  'minecraft:raw_gold',           800,  256)
   erz('copper',        'Kupfer-Ader',            'wueste',    'haeufig', 'minecraft:raw_copper',         500,  256)
-  erz('uranium',       'Uran-Ader',              'wueste',    'selten',  'createnuclear:raw_uranium',   1000,  512)
+  erz('uranium',       'Uran-Ader',              'wueste',    'selten',  'sta:raw_uranium',             1000,  512)
   fluessig('oil',      'Rohöl-Quelle',           'wueste',    'normal',  'createdieselgenerators:crude_oil',
                                                                          'createdieselgenerators:crude_oil_bucket', 500, 40, 512)
 
   // Ozean / Strand / Fluss
-  erz('lead',          'Blei-Ader',              'meer',      'normal',  'createnuclear:raw_lead',       600,  256)
+  // Name bleibt 'lead' (früher Blei aus Create Nuclear), damit vorhandene Adern an ihrem Ort bleiben
+  erz('lead',          'Fluorit-Ader',           'meer',      'normal',  'sta:raw_fluorite',             600,  256)
   erz('lapis',         'Lapis-Ader',             'meer',      'normal',  'minecraft:lapis_lazuli',       600,  256)
 
   // Wald / Ebene  (Zink früh und häufig, weil Messing früh gebraucht wird)

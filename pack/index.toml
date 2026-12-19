@@ -90,6 +90,10 @@ file = "config/ae2wtlib.toml"
 hash = "18894f2fb101d59d2740d60c8a630fda90edfc59700acad1ae012ceade58a5d5"
 
 [[files]]
+file = "config/aeqc.json"
+hash = "98ab57f93fc73e8d5142846944dd5ddd08dfe228db343c2fab713accabbdf4ea"
+
+[[files]]
 file = "config/aeronautics-server.toml"
 hash = "733a50c4a935c18257572c88cf0df06e85978671930984248d4dac1ffdfb6b19"
 
@@ -661,7 +665,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "22ad81d20681fe2ac6c43302f17f5347d4a59286e6209f2c00ccbd17b8696f93"
+hash = "45733e29fa7206c3caaef2d0d6d03bf59f28f9b04e1048900c9f5e9dbc5fd8ac"
 preserve = true
 
 [[files]]
@@ -676,7 +680,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "f84cc7fe372ad362bac69d62509f00725c05ef7056ce3e7376b51936a52931fc"
+hash = "80320b1b663bdd539e9470358ecd3f8d5512c3a400e5eaa649582362e7a199e0"
 preserve = true
 
 [[files]]
@@ -714,6 +718,10 @@ preserve = true
 [[files]]
 file = "config/locopacktweaks-server.toml"
 hash = "a9bccb757019f360518ab53d1a102cc1f1aa7bb2df709e440f3898bb04716baf"
+
+[[files]]
+file = "config/malilib.json"
+hash = "d375c3c93c77e4b9b871477009c2ab6a3564470e839597ee2cf5a0a5218eb9e0"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -1539,11 +1547,6 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "5e5949e5d206854e3e40c6c4f3e27db0534df7eeb7c7a64ab177408e7a34fd63"
-metafile = true
-
-[[files]]
-file = "mods/jei-crafting-tree.pw.toml"
-hash = "e8aad3d6526c99856349699931b33ce34e69ce920b9d10f3cae242b55c39e1e3"
 metafile = true
 
 [[files]]

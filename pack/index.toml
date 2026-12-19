@@ -1605,8 +1605,8 @@ hash = "2c847868e06c5e346a7c6a66755f877c13e88fdb0697069f252bb299f1e051b7"
 metafile = true
 
 [[files]]
-file = "mods/locopacktweaks-1.23.6.jar"
-hash = "c2e6d7c1f9518af418b73ba0ec0f49cc20d552d99c62cc82a3f314c0b2a82399"
+file = "mods/locopacktweaks-1.24.0.jar"
+hash = "112a6919dd65a0e1fc775259344c8c21b48a4287e9c737bc7f72e1b8a051f984"
 
 [[files]]
 file = "mods/macaws-bridges.pw.toml"

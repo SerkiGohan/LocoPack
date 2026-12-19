@@ -338,12 +338,12 @@ hash = "bd7194849785c9704eb361f82d084f3e92e2374f518946e786c5016ce027e9e4"
 
 [[files]]
 file = "config/createthrusters-client.toml"
-hash = "0fac7383297c652c49cc53b7d8480f6a5787622d532b6dd69ca724f3de290a51"
+hash = "6225cca9c5ec1fa5914d855ca284be520a608ba1a7c8ef522455fd2167869b3b"
 preserve = true
 
 [[files]]
 file = "config/createthrusters-common.toml"
-hash = "6489e4df971ba974a4883d4e33c6f91e113c2aaf0ad02b55295172bfca017403"
+hash = "e146d50afda6a2a7360c0bc1c63747322e72f47ede406cd302ba53d4ec42e407"
 
 [[files]]
 file = "config/createthrusters-fuels.json"
@@ -351,7 +351,12 @@ hash = "b5765ea3ea2836a920e0a0085d0d8765f0a4d20dc3d574829b89f343bfcb5ae8"
 
 [[files]]
 file = "config/createthrusters-server.toml"
-hash = "9e993c706f8baab3e8c7cf8bcf26c3204330031e5674ef827c7ba503a6623bf5"
+hash = "6fbb3dc8a0b7f7e442d80305a166a6c15362df506cd03d9e1d5ad3a7c5f458ff"
+
+[[files]]
+file = "config/createthrusters-ship-map-client.toml"
+hash = "0a36ba18f70a8354a9d99aeb2d0de0bb05efd16c8ccbda9f21da41eb0d4ca62b"
+preserve = true
 
 [[files]]
 file = "config/createthrusters-tablet-apps-server.toml"
@@ -575,6 +580,10 @@ file = "config/gadgetsngizmos-lua-common.toml"
 hash = "e5ef22899baebfce1b0780fe54aaf5d45f9984e01626566dc4ce6c6f12e1f67c"
 
 [[files]]
+file = "config/gadgetsngizmos-lua-server.toml"
+hash = "f2b3a226e1d448b1da0d9b1a4e6c6c9a549b1519b9da225d9f3caa3251f0fe2f"
+
+[[files]]
 file = "config/gadgetsngizmos-overlay-client.toml"
 hash = "2b73d3db71bede37296633f23f6ae6cef8b20407a8cb761ec0b507e0bb5bb263"
 preserve = true
@@ -712,7 +721,7 @@ hash = "3bdc0b3893ed909d1e4483c6e2fc2bc85f15923c3cba64fec34f63b399092c92"
 
 [[files]]
 file = "config/locopacktweaks-client.toml"
-hash = "19b7dc9391e337da9bebc2d340ec4b8bd58334e075fba88d6590b30c989acd24"
+hash = "65a8ff3179f0b4061245b01508b7bdf7ee6c68a06bd401312422f8717f104323"
 preserve = true
 
 [[files]]
@@ -1261,7 +1270,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
-hash = "34ea8118c8d9632638913db0b6f8417e45b2698f80e72fd6f6d84d7a548e1c8d"
+hash = "1d0de0cbbc844dc13a92cf49a99ba173cbeaf8c178368de0de95d9998d129850"
 metafile = true
 
 [[files]]

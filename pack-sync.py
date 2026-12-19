@@ -61,6 +61,7 @@ EXCLUDE = [
     "config/quark_emotes/*", "config/voicechat/voicechat-client.properties",
     "config/voicechat/username-cache.json", "config/voicechat/player-volumes.properties",
     "config/jei/world/*",  # JEI-Lesezeichen/Suchverlauf je Welt/Server (enthält Server-Adressen)
+    "config/createthrusters/*", "config/gadgetsngizmos/*",  # Gizmos: Lua-Arbeitsbereiche, Tutorials je Welt/Spieler (UUIDs)
 ]
 
 # Nur beim ersten Installieren, danach gehören sie dem Spieler

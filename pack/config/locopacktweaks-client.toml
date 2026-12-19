@@ -7,3 +7,9 @@
 	# Default: 100
 	# Range: 0 ~ 300
 	taillightPercent = 100
+	#Lichtkegel nur bei Dunkelheit (Nacht, Regen, Tunnel, Halle). Tagsüber im Freien leuchtet nur das Glas.
+	autoBeam = true
+
+[steam]
+	#Dampf an den Zylindern von Dampflok-Bogeys (Blocks & Bogies) beim Anfahren und Ziehen.
+	cylinderSteam = true

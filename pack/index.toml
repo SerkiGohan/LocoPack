@@ -256,6 +256,11 @@ file = "config/create_flight_control-server.toml"
 hash = "72c2fdc64644d543385d7285fbc4c0683155e1c478870be095931ad3e541520f"
 
 [[files]]
+file = "config/create_horns-client.toml"
+hash = "2bba6673d6f54d8ab2812fbe1c79d23c514352865d46b0e11d289f46799f570e"
+preserve = true
+
+[[files]]
 file = "config/createaddition-common.toml"
 hash = "feb4b2ce386431be41ace375d57aa9939a5149793e6b3089655c0783e0b592e7"
 
@@ -414,7 +419,7 @@ hash = "87fa025e3fa343b7e2300a9044e39c5f83299f2443071df7cd99f0296a8d5a9e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "09f548630248059a44749c5118f0c6eab1d25c5c6d6b745f6b6c61975e25b5dc"
+hash = "7827b3d0ca27e1c1e7ef7b3ee9379be7f53297e5370b27610caf08cd39f3c628"
 preserve = true
 
 [[files]]
@@ -461,7 +466,7 @@ hash = "60a758a55730a593a2e225989ab1123845bdccea73a7528c2ae3f445a9758e0e"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "af90a11f1b0f817172229feb72792b8a14fe735f8efe941fdb6c0586f8deb5df"
+hash = "0ebbe00907728bad6a4ce6a83e2f4b50801627bb04589663113c0d38eee72e17"
 preserve = true
 
 [[files]]
@@ -656,7 +661,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "9f4daff3ba582e3a73f5f46d270b9a1e7de2c263ed9bbda9e6d879d87c1cda92"
+hash = "22ad81d20681fe2ac6c43302f17f5347d4a59286e6209f2c00ccbd17b8696f93"
 preserve = true
 
 [[files]]
@@ -671,12 +676,17 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "ba9aecb8f4bc632e9a11dbe67ac5b45cf22d84595e860c3e39ce04fbbdf9174c"
+hash = "f84cc7fe372ad362bac69d62509f00725c05ef7056ce3e7376b51936a52931fc"
 preserve = true
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
 hash = "729cd9f0817c7870e5c22d77b4db4b5f98d78c86c6f3214dcb777f5e720ee703"
+preserve = true
+
+[[files]]
+file = "config/jeict-client.toml"
+hash = "b313e7fb6bfd83a40fc4d07a995ac06d541c22f694af7f395bd3e8fb6ef0456e"
 preserve = true
 
 [[files]]
@@ -703,7 +713,7 @@ preserve = true
 
 [[files]]
 file = "config/locopacktweaks-server.toml"
-hash = "688465928b4c66a7f7844eb1897d81daf2e0d29ba9bbc2b81da5eab47023075a"
+hash = "a9bccb757019f360518ab53d1a102cc1f1aa7bb2df709e440f3898bb04716baf"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -1132,6 +1142,16 @@ hash = "a79c64257bc220e0b3813f4f822ece6d7ab3d5ec5916f43fb7f465ffde130d15"
 metafile = true
 
 [[files]]
+file = "mods/ae2-jei-integration.pw.toml"
+hash = "0585d52a4d8b0a5cf9cdafb07c38b3d48314796a20b9bb2db1e4c17a45bd8181"
+metafile = true
+
+[[files]]
+file = "mods/ae2-qol-client.pw.toml"
+hash = "a7e7118e933314365b41416fa9166b6a3d54197f064977da02f914b02de38583"
+metafile = true
+
+[[files]]
 file = "mods/ae2.pw.toml"
 hash = "8160a3e8e433d4eb9773823945f321f7fe7acec72f52eb27d0ae8ba7bed4dd3b"
 metafile = true
@@ -1309,6 +1329,11 @@ metafile = true
 [[files]]
 file = "mods/create-high-seas.pw.toml"
 hash = "907376712d141a4fccaa450b6218c02cfe215816221edd80c171c60c5a806b6f"
+metafile = true
+
+[[files]]
+file = "mods/create-horns-n-whistles.pw.toml"
+hash = "14aead7267c389ee19420d9864fc31ad28a02191940d11760219c4e45a443f05"
 metafile = true
 
 [[files]]
@@ -1517,6 +1542,11 @@ hash = "5e5949e5d206854e3e40c6c4f3e27db0534df7eeb7c7a64ab177408e7a34fd63"
 metafile = true
 
 [[files]]
+file = "mods/jei-crafting-tree.pw.toml"
+hash = "e8aad3d6526c99856349699931b33ce34e69ce920b9d10f3cae242b55c39e1e3"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "55fd0c9c439d58e7cdbdb33ff97ecda0ccc431b455ec4aca9798e79fbf184524"
 metafile = true
@@ -1623,6 +1653,11 @@ metafile = true
 [[files]]
 file = "mods/macaws-windows.pw.toml"
 hash = "380e4fb6a7098e6af3d9a27a079775e37412a589d290f5dbab27467d825d1c26"
+metafile = true
+
+[[files]]
+file = "mods/mafglib.pw.toml"
+hash = "cec49e98a86987a54a93dd26e56ce6dcceead1fa21511c49c698fd335cc9a895"
 metafile = true
 
 [[files]]

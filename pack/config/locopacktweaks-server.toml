@@ -43,3 +43,21 @@
 	invertFacing = false
 	#Jede Signal-Vorbeifahrt (auch von hinten) mit Begriff im Chat und im Log melden.
 	debug = false
+
+#Wasserverbrauch der Loconautics-Kessel (Firebox).
+[boiler_water]
+	#true  = Wasser hängt an der Arbeit: an den SU, die Boiler Bogeys und Steam Takeoff dem Kessel
+	#        abnehmen (Gauge 'Bogey Power' / 'Steam Output'), plus abgeblasener Dampf am Sicherheitsventil.
+	#        Stehende Lok ohne Abblasen verbraucht nichts.
+	#false = Original-Loconautics: Verbrauch hängt am Kesseldruck, auch im Stand (mal 'scale').
+	workBased = true
+	#workBased: Wasserverbrauch in mB pro Sekunde je 1000 SU, die dem Kessel abgenommen werden.
+	#Beispiel: 25 und 2000 SU -> 50 mB/s = 3 Buckets pro Minute.
+	# Default: 25.0
+	# Range: 0.0 ~ 1000.0
+	mbPerSecondPer1000Su = 25.0
+	#Faktor auf den abgeblasenen Dampf (workBased) bzw. auf den ganzen Verbrauch (false).
+	#1.0 = wie Loconautics.
+	# Default: 0.5
+	# Range: 0.0 ~ 4.0
+	scale = 0.5
